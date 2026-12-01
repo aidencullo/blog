@@ -1,8 +1,14 @@
 ---
 layout: default
 ---
-<h1>{{ site.title | escape }}</h1>
-<p>{{ site.description | escape }}</p>
-{%- for post in site.posts -%}
+<h1>{{ page.heading | default: site.title | escape }}</h1>
+<p>{{ page.blurb | default: site.description | escape }}</p>
+{%- assign lang = page.lang | default: 'en' -%}
+{%- if lang == 'en' -%}
+  {%- assign posts = site.posts -%}
+{%- else -%}
+  {%- assign posts = site.pages | where: "lang", lang | where: "layout", "post" | sort: "date" | reverse -%}
+{%- endif -%}
+{%- for post in posts -%}
 <p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> — {{ post.date | date: "%b %-d, %Y" }}</p>
 {%- endfor -%}
