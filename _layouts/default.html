@@ -3,19 +3,22 @@
 {%- assign lang = page.lang | default: 'en' -%}
 {%- if lang == 'fr' -%}
   {%- assign site_name = "Le blog d'Aiden" -%}
-  {%- assign lang_label = "Langue :" -%}
+  {%- assign current_lang = "Français" -%}
+  {%- assign other_label = "Autres langues :" -%}
   {%- assign en_url = page.url | remove_first: '/fr' -%}
   {%- assign fr_url = page.url -%}
   {%- assign es_url = page.url | replace_first: '/fr', '/es' -%}
 {%- elsif lang == 'es' -%}
   {%- assign site_name = "El blog de Aiden" -%}
-  {%- assign lang_label = "Idioma:" -%}
+  {%- assign current_lang = "Español" -%}
+  {%- assign other_label = "Otros idiomas:" -%}
   {%- assign en_url = page.url | remove_first: '/es' -%}
   {%- assign fr_url = page.url | replace_first: '/es', '/fr' -%}
   {%- assign es_url = page.url -%}
 {%- else -%}
   {%- assign site_name = site.title -%}
-  {%- assign lang_label = "Language:" -%}
+  {%- assign current_lang = "English" -%}
+  {%- assign other_label = "Other languages:" -%}
   {%- assign en_url = page.url -%}
   {%- assign fr_url = '/fr' | append: page.url -%}
   {%- assign es_url = '/es' | append: page.url -%}
@@ -24,15 +27,59 @@
 <html lang="{{ lang }}">
   <head>
     <meta charset="utf-8">
-    <style>a { text-decoration: none; }</style>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      a { text-decoration: none; }
+      .lang-picker { position: relative; display: inline-block; text-align: left; }
+      .lang-picker > button { background: #fff; border: 1px solid #888; border-radius: 6px; padding: 5px 12px; font: inherit; cursor: pointer; }
+      .lang-picker > button:hover, .lang-picker > button:focus { background: #f0f0f0; }
+      .lang-menu { display: none; position: absolute; right: 0; top: 100%; margin-top: 4px; background: #fff; border: 1px solid #888; border-radius: 6px; min-width: 150px; z-index: 20; box-shadow: 0 2px 8px rgba(0,0,0,0.15); }
+      .lang-menu.open { display: block; }
+      .lang-menu a { display: block; padding: 7px 12px; color: #111; }
+      .lang-menu a:hover, .lang-menu a:focus { background: #f0f0f0; }
+      .lang-menu a[aria-current="true"] { font-weight: bold; }
+    </style>
     <title>{{ page.title | escape }}{% if page.title %} · {% endif %}{{ site_name | escape }}</title>
   </head>
   <body>
-<p align="right"><label for="lang-select">{{ lang_label }}</label> <select id="lang-select" onchange="window.location.href=this.value;">
-<option value="{{ en_url | relative_url }}"{% if lang == 'en' %} selected{% endif %}>English</option>
-<option value="{{ fr_url | relative_url }}"{% if lang == 'fr' %} selected{% endif %}>Français</option>
-<option value="{{ es_url | relative_url }}"{% if lang == 'es' %} selected{% endif %}>Español</option>
-</select></p>
+    <div align="right">
+      <div class="lang-picker">
+        <button type="button" id="lang-button" aria-haspopup="true" aria-expanded="false">{{ current_lang }} &#9662;</button>
+        <div class="lang-menu" id="lang-menu">
+          <a href="{{ en_url | relative_url }}"{% if lang == 'en' %} aria-current="true"{% endif %}>English{% if lang == 'en' %} &#10003;{% endif %}</a>
+          <a href="{{ fr_url | relative_url }}"{% if lang == 'fr' %} aria-current="true"{% endif %}>Français{% if lang == 'fr' %} &#10003;{% endif %}</a>
+          <a href="{{ es_url | relative_url }}"{% if lang == 'es' %} aria-current="true"{% endif %}>Español{% if lang == 'es' %} &#10003;{% endif %}</a>
+        </div>
+      </div>
+      <div style="font-size: small; margin-top: 6px;">{{ other_label }}</div>
+      <div id="google_translate_element"></div>
+    </div>
+    <script>
+      (function () {
+        var button = document.getElementById('lang-button');
+        var menu = document.getElementById('lang-menu');
+        button.addEventListener('click', function (event) {
+          event.stopPropagation();
+          var open = menu.classList.toggle('open');
+          button.setAttribute('aria-expanded', open ? 'true' : 'false');
+        });
+        document.addEventListener('click', function () {
+          menu.classList.remove('open');
+          button.setAttribute('aria-expanded', 'false');
+        });
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape') {
+            menu.classList.remove('open');
+            button.setAttribute('aria-expanded', 'false');
+            button.focus();
+          }
+        });
+      })();
+      function googleTranslateElementInit() {
+        new google.translate.TranslateElement({pageLanguage: '{{ lang }}', layout: google.translate.TranslateElement.InlineLayout.SIMPLE}, 'google_translate_element');
+      }
+    </script>
+    <script src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 {{ content }}
   </body>
 </html>
