@@ -3,6 +3,11 @@ layout: post
 lang: es
 title: "Probando las opciones"
 date: 2026-11-27
+tldr:
+  - "Compró una opción put sobre un índice en Schwab; no espera que funcione, solo está probando las opciones."
+  - "No quiere un trabajo donde lo puedan despedir tan fácilmente; mira hacia gobierno/tecnología/política, o crear su propia empresa."
+  - "Su saldo bancario bajó del umbral que quería para emergencias, y eso tiene que ponerlo en marcha."
+
 ---
 
 Bueno, este ya es básicamente solo una entrada de diario a estas alturas.

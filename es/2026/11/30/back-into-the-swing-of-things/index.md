@@ -3,6 +3,11 @@ layout: post
 lang: es
 title: "Volviendo a la rutina"
 date: 2026-11-30
+tldr:
+  - "Un lunes frío, volviendo a la rutina después del fin de semana."
+  - "Hizo su fisioterapia, fue al médico y se hizo análisis de sangre; se puede llamar una victoria."
+  - "Se siente proactivo pero sin dirección, y quizás postergando lo importante."
+
 ---
 
 Este va a ser corto — hace mucho frío y estoy afuera. Es lunes, así que estoy volviendo a la rutina. El clima está de mierda, no voy a mentir.

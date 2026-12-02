@@ -3,6 +3,11 @@ layout: post
 lang: es
 title: "¿Qué trabajo quiero?"
 date: 2026-12-01
+tldr:
+  - "Una noche inquieta, y luego una sesión de terapia que le hizo darse cuenta de que no sabe qué trabajo quiere."
+  - "Se inclina por la tecnología, pero no la ingeniería; quizás QA, pruebas o investigación de sistemas."
+  - "Duda en hacer entrevistas después de tanto tiempo sin programar."
+
 ---
 
 Hoy, otra vez, no es un día mucho mejor. No me siento tan mal. No dormí muy bien anoche, estaba muy inquieto por alguna razón, me desperté un montón de veces, no sé por qué. Estaba corriendo de un lado a otro y haciendo muchas cosas anoche, así que no sé. En realidad, ni siquiera voy a intentar analizarlo, solo voy a seguir adelante lol.
