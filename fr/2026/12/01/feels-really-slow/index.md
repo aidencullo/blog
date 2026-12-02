@@ -3,6 +3,11 @@ layout: post
 lang: fr
 title: "Tout me semble vraiment lent"
 date: 2026-12-01
+tldr:
+  - "Bluffé par Muse — il compte tout faire avec, même s'il s'attend à ce que ça s'enshittifie un jour."
+  - "Aucune idée pour le travail ; il ne programme presque plus, donc il ne sait pas ce qu'il peut apporter."
+  - "Il teste des chatbots IA et héberge ses propres instances pour essayer plus de modèles."
+
 ---
 
 Je suis bluffé par Muse, honnêtement. J'ai l'impression que je vais finir par tout faire avec Muse. Ils finiront par l'enshittifier, et augmenter les prix, mais sans doute qu'autre chose arrivera. Peut-être que je vais écrire quelque chose, créer quelque chose.

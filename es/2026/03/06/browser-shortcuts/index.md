@@ -3,6 +3,10 @@ layout: post
 lang: es
 title: "atajos del navegador"
 date: 2026-03-06
+tldr:
+  - "Diez atajos de teclado de Chrome/Firefox a los que siempre vuelve."
+  - "Desde Cmd+L para la barra de direcciones hasta Cmd+Mayús+T para reabrir pestañas cerradas."
+
 ---
 
 Diez atajos de Chrome/Firefox a los que sigo volviendo:

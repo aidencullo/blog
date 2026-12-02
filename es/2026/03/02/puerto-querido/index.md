@@ -3,6 +3,11 @@ layout: post
 lang: es
 title: "puerto querido"
 date: 2026-03-02
+tldr:
+  - "Se siente en casa en Puerto, México, y piensa en quedarse para siempre."
+  - "Nueva York no le sienta bien ahora mismo, y no sabe por qué."
+  - "Se pregunta para qué volvería a Estados Unidos."
+
 ---
 
 Bueno estoy aqui en Mexico, en puerto, pasándole de cien. Siento bien, muy en casa. Se supone que es un lugar que conozco y por eso me siento muy bien pero no sé.

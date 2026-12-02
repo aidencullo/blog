@@ -3,6 +3,10 @@ layout: post
 lang: es
 title: "Pensamientos en línea"
 date: 2026-03-07
+tldr:
+  - "Quiere publicar todos sus pensamientos en línea, incluso los que deberían quedarse en un diario."
+  - "Se enamora de cada mujer que conoce, y cree que es falta de confianza en sí mismo."
+
 ---
 
 Por alguna razón extraña, quiero publicar como todos mis pensamientos en línea, en mi blog. Algunas de estas cosas probablemente deberían ir en un diario y estar guardadas muy muy lejos. O sea, francamente, simplemente no creo que debas poner cierta información en la web, así que trato de no revelar demasiados detalles personales, quizás me arrepienta de esto. No sé.

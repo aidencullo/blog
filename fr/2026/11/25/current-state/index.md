@@ -3,6 +3,11 @@ layout: post
 lang: fr
 title: "Rien de nouveau sur le front de l'emploi"
 date: 2026-11-25
+tldr:
+  - "Toujours en recherche d'emploi — en fait une recherche de revenus, pas d'un métier précis."
+  - "La prime d'assurance de décembre vient de retirer quelques centaines de dollars de son compte."
+  - "De bonne humeur — il mange bien, cuisine, fait du sport, voit du monde — et ouvert à autre chose que l'ingénierie logicielle."
+
 ---
 
 Bon, ça va être un article de blog personnel sur mon état actuel. Alors, quoi de neuf pour moi ? Je ne sais pas. Oui, toujours pareil — je cherche un emploi, je suppose, ou... j'ai juste besoin de trouver une source de revenus.

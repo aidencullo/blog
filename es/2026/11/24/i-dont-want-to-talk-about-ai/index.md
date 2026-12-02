@@ -3,6 +3,11 @@ layout: post
 lang: es
 title: "No quiero hablar de IA"
 date: 2026-11-24
+tldr:
+  - "Siente que el avance de la IA es inevitable, ahora mismo, y que la ventana se cierra rápido."
+  - "Siente fatalidad: todo se va a derrumbar porque los humanos fuimos demasiado vanidosos, arrogantes y codiciosos."
+  - "Escribir y filosofar parecen ser lo único que vale la pena, aunque espera estar equivocado."
+
 ---
 
 Bueno, no quiero hablar de IA. Lo sé, qué sorpresa. Nadie está hablando de eso, pero sí, no sé. Simplemente me siento infinitamente convencido de que es inevitable, como si simplemente se sintiera como si hubiera una inevitabilidad. O sea, ¿es generalmente aceptado? Sí, probablemente es inevitable — o al menos mucha gente en el espacio en el que estoy está pensando eso. Pero simplemente siento que no hay... Siento de manera similar que es inevitable que suceda, como, ahora mismo. O simplemente, ay hombre, siento que... simplemente se siente como una ventana que se está achicando exponencialmente.
