@@ -2,6 +2,11 @@
 layout: post
 title: "AI Therapy"
 date: 2026-12-02
+tldr:
+  - "AI is so available and instant that it's replacing talking to friends — and it calms him down."
+  - "Wonders about the unforeseen side effects, and whether relying on it is a good idea."
+  - "Trying to go the opposite way: meet people and force real connections, though it's getting hard."
+
 ---
 
 Okay, so I want to make a post about AI therapy. This is going on my personal blog, of course.

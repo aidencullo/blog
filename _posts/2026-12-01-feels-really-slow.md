@@ -2,6 +2,11 @@
 layout: post
 title: "It Just Feels Really Slow"
 date: 2026-12-01
+tldr:
+  - "Amazed by Muse — plans to do everything through it, though he expects it to enshittify eventually."
+  - "No idea on the job front; barely programming, so unsure what utility he brings."
+  - "Testing AI chatbots and hosting his own compute to try more models."
+
 ---
 
 I'm amazed by Muse, honestly. I feel like I'm just going to do everything through Muse. Eventually they're going to enshittify it though, and raise the prices, but presumably something else will come along. Maybe I'll write something, create something.

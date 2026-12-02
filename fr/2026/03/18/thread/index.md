@@ -3,6 +3,11 @@ layout: post
 lang: fr
 title: "Thread"
 date: 2026-03-18
+tldr:
+  - "Il a créé Thread : un site où tout le monde peut commenter anonymement, sans censure."
+  - "Il s'attend à du spam, des grossièretés et des failles de sécurité — et à devoir le fermer vite."
+  - "C'est une expérience sociale pour voir ce que les gens écrivent et comment ils réagissent."
+
 ---
 
 J'ai créé [ce site](https://aidencullo.github.io/thread/), il s'appelle juste « Thread ». L'idée, c'est que je crée un site web où n'importe qui peut aller et commenter anonymement. Je suis juste curieux de voir où ça va. Je me demande ce que les gens vont écrire. Il n'y a aucune censure ou quoi que ce soit, donc je suis sûr que les gens vont immédiatement commencer à spammer ou essayer d'exposer des failles de sécurité ou juste dire des choses grossières. Tu sais, il faudra probablement le fermer immédiatement si quelqu'un publie les informations personnelles de quelqu'un. Je suppose que c'est vraiment une idée ou un projet assez intenable, mais je le commence un peu comme une expérience sociale. Je suis sûr qu'il faudra le retirer rapidement. Il se fera probablement retirer automatiquement par un service, mais c'est un peu l'idée.

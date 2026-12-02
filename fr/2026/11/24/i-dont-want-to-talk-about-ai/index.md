@@ -3,6 +3,11 @@ layout: post
 lang: fr
 title: "Je ne veux pas parler d'IA"
 date: 2026-11-24
+tldr:
+  - "Il sent que l'avancée de l'IA est inévitable, en ce moment même, et que la fenêtre se referme vite."
+  - "Un sentiment de malheur : tout va s'effondrer parce que les humains étaient trop vaniteux, arrogants et cupides."
+  - "Écrire et philosopher semblent être les seules choses qui vaillent la peine — même s'il espère avoir tort."
+
 ---
 
 Bon, je ne veux pas parler d'IA. Je sais, quelle surprise. Personne n'en parle, mais oui, je ne sais pas. Je suis juste intimement convaincu que c'est inévitable. Je veux dire, est-ce que c'est généralement admis ? Oui, c'est sans doute inévitable — ou du moins, beaucoup de gens dans le milieu où je suis pensent ça. Mais je sens juste qu'il n'y a pas... Je ressens aussi que c'est inévitable que ça arrive, genre, maintenant. Ou juste, ah mec, j'ai l'impression que... j'ai juste l'impression qu'il y a une fenêtre qui se referme de façon exponentielle.

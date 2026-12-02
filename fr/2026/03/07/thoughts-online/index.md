@@ -3,6 +3,10 @@ layout: post
 lang: fr
 title: "Pensées en ligne"
 date: 2026-03-07
+tldr:
+  - "Il veut publier toutes ses pensées en ligne — même celles qui devraient rester dans un journal intime."
+  - "Il tombe amoureux de chaque femme qu'il rencontre, et pense que c'est un manque de confiance en lui."
+
 ---
 
 Pour une raison bizarre, je veux publier genre toutes mes pensées en ligne, sur mon blog. Certaines de ces choses devraient probablement aller dans un journal intime et être enfermées très très loin. Je veux dire, franchement, je ne pense juste pas qu'il faut mettre certaines infos sur le web, donc j'essaie de ne pas révéler trop de détails personnels, peut-être que je le regretterai. Je ne sais pas.

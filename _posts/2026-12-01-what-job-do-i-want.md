@@ -2,6 +2,11 @@
 layout: post
 title: "What Job Do I Want?"
 date: 2026-12-01
+tldr:
+  - "Restless night, then a therapy session that made him realise he doesn't know what job he wants."
+  - "Leaning toward tech but not engineering — maybe QA, testing, or researching systems."
+  - "Hesitant about interviews after so long away from programming."
+
 ---
 
 Today, again, not so much a better day. Not feeling too bad. I didn't sleep too well last night, I was very restless for some reason, woke up a bunch of times, not sure why. I was running around and doing a lot last night, so I don't know. Actually, I'm not even going to try to analyze it or anything, I'm just going to move on lol.
