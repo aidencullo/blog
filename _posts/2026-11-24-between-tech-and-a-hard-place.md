@@ -2,6 +2,11 @@
 layout: post
 title: "Between Tech and a Hard Place"
 date: 2026-11-24
+tldr:
+  - "Just quit his bar job after six months; now jobless and looking, preferably in tech."
+  - "Laid off from J.P. Morgan in March 2025 and hasn't programmed in a long time."
+  - "Unsure what vocation to pursue, and trying to be less fatalistic about it."
+
 ---
 
 Wanted to write a blog post just about how I'm feeling right now. I haven't made a blog post in a minute. Been journaling a tiny bit. Really not a lot.

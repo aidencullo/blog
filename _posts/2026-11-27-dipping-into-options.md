@@ -2,6 +2,11 @@
 layout: post
 title: "Dipping Into Options"
 date: 2026-11-27
+tldr:
+  - "Bought an index put on Schwab — doesn't expect it to work, just dipping into options."
+  - "Doesn't want a job where he can be fired so easily again; eyeing government/tech/policy, or starting something of his own."
+  - "Bank balance dropped below his emergency threshold, which has to kick him into gear."
+
 ---
 
 Alright, this one's basically just a diary entry at this point.

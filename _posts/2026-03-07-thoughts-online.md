@@ -2,6 +2,10 @@
 layout: post
 title: "Thoughts Online"
 date: 2026-03-07
+tldr:
+  - "He wants to publish all his thoughts online — even ones that belong in a locked diary."
+  - "He keeps falling for every woman he meets, and thinks it's a lack of self-confidence."
+
 ---
 
 For some odd reason, I want to publish like all my thoughts online, on my blog. Some of these things should probably go in a diary/journal and be locked far far away. I mean frankly, I just don't think you should put certain info on the web so I try to refrain from revealing too many personal details, maybe I'll regret this. I don't know.

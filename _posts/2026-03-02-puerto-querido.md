@@ -1,6 +1,11 @@
 ---
 title: "puerto querido"
 date: 2026-03-02
+tldr:
+  - "Feeling at home in Puerto, Mexico — and thinking about staying for good."
+  - "New York doesn't feel good right now, and he's not sure why."
+  - "Wondering what he'd even go back to the US for."
+
 ---
 
 Bueno estoy aqui en Mexico, en puerto, pasándole de cien. Siento bien, muy en casa. Se supone que es un lugar que conozco y por eso me siento muy bien pero no sé.

@@ -5,14 +5,51 @@ layout: default
 {%- if lang == 'fr' -%}
   {%- assign home_label = "Accueil" -%}
   {%- assign home_url = "/fr/" -%}
+  {%- assign show_full = "Afficher l'article complet" -%}
+  {%- assign show_tldr = "Afficher le résumé seulement" -%}
 {%- elsif lang == 'es' -%}
   {%- assign home_label = "Inicio" -%}
   {%- assign home_url = "/es/" -%}
+  {%- assign show_full = "Mostrar el artículo completo" -%}
+  {%- assign show_tldr = "Mostrar solo el resumen" -%}
 {%- else -%}
   {%- assign home_label = "Home" -%}
   {%- assign home_url = "/" -%}
+  {%- assign show_full = "Show full post" -%}
+  {%- assign show_tldr = "Show TL;DR only" -%}
 {%- endif -%}
 <p><a href="{{ home_url | relative_url }}">{{ home_label }}</a></p>
 <h1>{{ page.title | escape }}</h1>
 <p>{{ page.date | date: "%b %-d, %Y" }}</p>
+{%- if page.tldr -%}
+<p><button id="toggle" onclick="toggleMode()">{{ show_full }}</button></p>
+<div id="tldr">
+<p><strong>TL;DR:</strong></p>
+<ul>
+{%- for item in page.tldr -%}
+<li>{{ item }}</li>
+{%- endfor -%}
+</ul>
+</div>
+<div id="full" style="display: none;">
 {{ content }}
+</div>
+<script>
+function toggleMode() {
+  var t = document.getElementById('tldr');
+  var f = document.getElementById('full');
+  var b = document.getElementById('toggle');
+  if (f.style.display === 'none') {
+    f.style.display = '';
+    t.style.display = 'none';
+    b.textContent = "{{ show_tldr }}";
+  } else {
+    f.style.display = 'none';
+    t.style.display = '';
+    b.textContent = "{{ show_full }}";
+  }
+}
+</script>
+{%- else -%}
+{{ content }}
+{%- endif -%}

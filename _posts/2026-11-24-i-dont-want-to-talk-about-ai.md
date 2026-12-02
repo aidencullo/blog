@@ -2,6 +2,11 @@
 layout: post
 title: "I Don't Want to Talk About AI"
 date: 2026-11-24
+tldr:
+  - "Feels AI's advance is inevitable, happening right now, with the window shrinking fast."
+  - "Doom and dread that it'll all come crashing down because humans were too vain, arrogant, and greedy."
+  - "Writing and philosophizing feel like the only worthwhile things left — though he hopes he's wrong."
+
 ---
 
 Alright, I don't want to talk about AI. I know, what a shocker. No one's talking about it, but yeah, I don't know. I feel just like infinitely bullish on it, like there just feels as though there's an inevitability of it. I mean, is it generally accepted? Yeah, it probably is inevitable — or at least a lot of people in the space that I'm in are thinking that. But I just feel like there's no... I similarly feel as though it's inevitable that it happens, like, right now. Or just, ah man, I feel like... just feels like a window that's, like, exponentially shrinking.
