@@ -3,9 +3,7 @@ layout: post
 lang: fr
 title: "raccourcis du navigateur"
 date: 2026-03-06
-tldr:
-  - "Dix raccourcis clavier Chrome/Firefox auxquels il revient sans cesse."
-  - "De Cmd+L pour la barre d'adresse à Cmd+Maj+T pour rouvrir les onglets fermés."
+tldr: "Dix raccourcis clavier Chrome et Firefox auxquels il revient sans cesse, de Cmd+L pour la barre d'adresse à Cmd+Maj+T pour rouvrir les onglets fermés."
 
 ---
 

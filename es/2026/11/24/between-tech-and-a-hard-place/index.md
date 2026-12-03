@@ -3,10 +3,7 @@ layout: post
 lang: es
 title: "Entre la tecnología y la espada y la pared"
 date: 2026-11-24
-tldr:
-  - "Acaba de dejar su trabajo en el bar después de seis meses; sin empleo, busca trabajo, preferiblemente en tecnología."
-  - "Lo despidieron de J.P. Morgan en marzo de 2025 y lleva mucho tiempo sin programar."
-  - "No sabe qué vocación seguir, e intenta ser menos fatalista."
+tldr: "Acaba de dejar su trabajo en el bar después de seis meses y busca trabajo, preferiblemente en tecnología, tras ser despedido de JPMorgan en marzo de 2025 y llevar mucho tiempo sin programar, sin saber qué vocación seguir e intentando ser menos fatalista."
 
 ---
 

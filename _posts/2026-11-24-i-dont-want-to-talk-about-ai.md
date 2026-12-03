@@ -2,10 +2,7 @@
 layout: post
 title: "I Don't Want to Talk About AI"
 date: 2026-11-24
-tldr:
-  - "Feels AI's advance is inevitable, happening right now, with the window shrinking fast."
-  - "Doom and dread that it'll all come crashing down because humans were too vain, arrogant, and greedy."
-  - "Writing and philosophizing feel like the only worthwhile things left — though he hopes he's wrong."
+tldr: "He feels AI's advance is inevitable, happening right now with the window shrinking fast, and dreads that it will all come crashing down because humans were too vain, arrogant and greedy, leaving writing and philosophizing as the only worthwhile things left — though he hopes he's wrong."
 
 ---
 

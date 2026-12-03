@@ -1,10 +1,7 @@
 ---
 title: "puerto querido"
 date: 2026-03-02
-tldr:
-  - "Feeling at home in Puerto, Mexico — and thinking about staying for good."
-  - "New York doesn't feel good right now, and he's not sure why."
-  - "Wondering what he'd even go back to the US for."
+tldr: "He feels at home in Puerto, Mexico and is thinking about staying for good, while New York doesn't feel good right now and he wonders what he'd even go back to the US for."
 
 ---
 

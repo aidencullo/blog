@@ -3,10 +3,7 @@ layout: post
 lang: fr
 title: "Quel métier est-ce que je veux ?"
 date: 2026-12-01
-tldr:
-  - "Une nuit agitée, puis une séance de thérapie qui lui a fait réaliser qu'il ne sait pas quel travail il veut."
-  - "Il penche pour la tech, mais pas l'ingénierie — peut-être le QA, les tests, ou la recherche sur les systèmes."
-  - "Il hésite à passer des entretiens après si longtemps sans programmer."
+tldr: "Après une nuit agitée, une séance de thérapie lui a fait réaliser qu'il ne sait pas quel travail il veut, même s'il penche pour la tech, mais pas l'ingénierie, peut-être le QA, les tests ou la recherche sur les systèmes, tout en hésitant à passer des entretiens après si longtemps sans programmer."
 
 ---
 

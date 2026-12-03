@@ -3,10 +3,7 @@ layout: post
 lang: es
 title: "No quiero hablar de IA"
 date: 2026-11-24
-tldr:
-  - "Siente que el avance de la IA es inevitable, ahora mismo, y que la ventana se cierra rápido."
-  - "Siente fatalidad: todo se va a derrumbar porque los humanos fuimos demasiado vanidosos, arrogantes y codiciosos."
-  - "Escribir y filosofar parecen ser lo único que vale la pena, aunque espera estar equivocado."
+tldr: "Siente que el avance de la IA es inevitable, ahora mismo, y que la ventana se cierra rápido, con una sensación de fatalidad de que todo se va a derrumbar porque los humanos fuimos demasiado vanidosos, arrogantes y codiciosos, y que escribir y filosofar parecen ser lo único que vale la pena, aunque espera estar equivocado."
 
 ---
 

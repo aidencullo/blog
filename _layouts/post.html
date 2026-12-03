@@ -24,12 +24,7 @@ layout: default
 {%- if page.tldr -%}
 <p><button id="toggle" onclick="toggleMode()">{{ show_full }}</button></p>
 <div id="tldr">
-<p><strong>TL;DR:</strong></p>
-<ul>
-{%- for item in page.tldr -%}
-<li>{{ item }}</li>
-{%- endfor -%}
-</ul>
+<p><strong>TL;DR:</strong> {{ page.tldr }}</p>
 </div>
 <div id="full" style="display: none;">
 {{ content }}

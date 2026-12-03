@@ -2,9 +2,7 @@
 layout: post
 title: "Thoughts Online"
 date: 2026-03-07
-tldr:
-  - "He wants to publish all his thoughts online — even ones that belong in a locked diary."
-  - "He keeps falling for every woman he meets, and thinks it's a lack of self-confidence."
+tldr: "He wants to publish all his thoughts online, even ones that belong in a locked diary, and he keeps falling for every woman he meets, which he thinks comes from a lack of self-confidence."
 
 ---
 

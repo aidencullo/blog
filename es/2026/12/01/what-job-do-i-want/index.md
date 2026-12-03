@@ -3,10 +3,7 @@ layout: post
 lang: es
 title: "¿Qué trabajo quiero?"
 date: 2026-12-01
-tldr:
-  - "Una noche inquieta, y luego una sesión de terapia que le hizo darse cuenta de que no sabe qué trabajo quiere."
-  - "Se inclina por la tecnología, pero no la ingeniería; quizás QA, pruebas o investigación de sistemas."
-  - "Duda en hacer entrevistas después de tanto tiempo sin programar."
+tldr: "Después de una noche inquieta, una sesión de terapia le hizo darse cuenta de que no sabe qué trabajo quiere, aunque se inclina por la tecnología, pero no la ingeniería, quizás QA, pruebas o investigación de sistemas, mientras duda en hacer entrevistas después de tanto tiempo sin programar."
 
 ---
 

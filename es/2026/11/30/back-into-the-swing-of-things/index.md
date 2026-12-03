@@ -3,10 +3,7 @@ layout: post
 lang: es
 title: "Volviendo a la rutina"
 date: 2026-11-30
-tldr:
-  - "Un lunes frío, volviendo a la rutina después del fin de semana."
-  - "Hizo su fisioterapia, fue al médico y se hizo análisis de sangre; se puede llamar una victoria."
-  - "Se siente proactivo pero sin dirección, y quizás postergando lo importante."
+tldr: "Un lunes frío, volviendo a la rutina después del fin de semana, hizo su fisioterapia, fue al médico y se hizo análisis de sangre, lo que se puede llamar una victoria, mientras se siente proactivo pero sin dirección, y quizás postergando lo importante."
 
 ---
 

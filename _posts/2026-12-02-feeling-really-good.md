@@ -2,10 +2,7 @@
 layout: post
 title: "Feeling Really Good"
 date: 2026-12-02
-tldr:
-  - "Feeling great — exercising, socialising, eating well, and following his intuition is working."
-  - "Applied to a few jobs and has a decent idea of what he's trying to do."
-  - "Doesn't want to go back to being a software engineer; bus tickets home for Christmas are $35, up from $20."
+tldr: "He's feeling great because exercising, socialising, eating well and following his intuition is working, and he applied to a few jobs with a decent idea of what he's trying to do, though he doesn't want to go back to being a software engineer and bus tickets home for Christmas are $35, up from $20."
 
 ---
 

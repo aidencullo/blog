@@ -2,10 +2,7 @@
 layout: post
 title: "All Quiet on the Job Front"
 date: 2026-11-25
-tldr:
-  - "Still job-hunting — really an income search, not a specific job search."
-  - "December insurance premium just drained a few hundred dollars from his account."
-  - "In good spirits — eating well, cooking, exercising, being social — and open to branching out beyond software engineering."
+tldr: "He's still job-hunting — really an income search, not a specific job search — after his December insurance premium drained a few hundred dollars from his account, but he's in good spirits, eating well, cooking, exercising and being social, and open to branching out beyond software engineering."
 
 ---
 

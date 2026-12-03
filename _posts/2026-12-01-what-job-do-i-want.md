@@ -2,10 +2,7 @@
 layout: post
 title: "What Job Do I Want?"
 date: 2026-12-01
-tldr:
-  - "Restless night, then a therapy session that made him realise he doesn't know what job he wants."
-  - "Leaning toward tech but not engineering — maybe QA, testing, or researching systems."
-  - "Hesitant about interviews after so long away from programming."
+tldr: "After a restless night, a therapy session made him realise he doesn't know what job he wants, though he's leaning toward tech but not engineering — maybe QA, testing or researching systems — while feeling hesitant about interviews after so long away from programming."
 
 ---
 

@@ -3,10 +3,7 @@ layout: post
 lang: fr
 title: "De retour dans le rythme"
 date: 2026-11-30
-tldr:
-  - "Un lundi froid, il reprend le rythme après le week-end."
-  - "Il a fait sa kiné, il est allé chez le médecin, il a fait des analyses de sang — on peut appeler ça une victoire."
-  - "Il se sent proactif mais sans direction, et peut-être qu'il procrastine sur l'essentiel."
+tldr: "Un lundi froid, il reprend le rythme après le week-end, a fait sa kiné, est allé chez le médecin et a fait des analyses de sang, ce qu'on peut appeler une victoire, tout en se sentant proactif mais sans direction, et peut-être en procrastinant sur l'essentiel."
 
 ---
 

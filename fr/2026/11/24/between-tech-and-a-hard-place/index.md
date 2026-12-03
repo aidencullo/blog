@@ -3,10 +3,7 @@ layout: post
 lang: fr
 title: "Entre la technologie et une impasse"
 date: 2026-11-24
-tldr:
-  - "Il vient de quitter son travail au bar après six mois ; sans emploi, il cherche, de préférence dans la tech."
-  - "Licencié de J.P. Morgan en mars 2025, il n'a pas programmé depuis longtemps."
-  - "Il ne sait pas quelle vocation choisir, et essaie d'être moins fataliste."
+tldr: "Il vient de quitter son travail au bar après six mois et cherche un emploi, de préférence dans la tech, après avoir été licencié de JPMorgan en mars 2025 et n'avoir pas programmé depuis longtemps, sans savoir quelle vocation choisir tout en essayant d'être moins fataliste."
 
 ---
 

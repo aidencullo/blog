@@ -2,10 +2,7 @@
 layout: post
 title: "AI Therapy"
 date: 2026-12-02
-tldr:
-  - "AI is so available and instant that it's replacing talking to friends — and it calms him down."
-  - "Wonders about the unforeseen side effects, and whether relying on it is a good idea."
-  - "Trying to go the opposite way: meet people and force real connections, though it's getting hard."
+tldr: "AI is so available and instant that it's replacing talking to friends and it calms him down, which makes him wonder about the unforeseen side effects and whether relying on it is a good idea, so he's trying to go the opposite way and meet people and force real connections, though it's getting hard."
 
 ---
 

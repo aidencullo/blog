@@ -3,10 +3,7 @@ layout: post
 lang: fr
 title: "Thread"
 date: 2026-03-18
-tldr:
-  - "Il a créé Thread : un site où tout le monde peut commenter anonymement, sans censure."
-  - "Il s'attend à du spam, des grossièretés et des failles de sécurité — et à devoir le fermer vite."
-  - "C'est une expérience sociale pour voir ce que les gens écrivent et comment ils réagissent."
+tldr: "Il a créé Thread, un site où tout le monde peut commenter anonymement sans censure, comme une expérience sociale pour voir ce que les gens écrivent et comment ils réagissent, en s'attendant à du spam, des grossièretés et des failles de sécurité qui l'obligeront à le fermer vite."
 
 ---
 

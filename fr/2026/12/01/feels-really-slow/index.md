@@ -3,10 +3,7 @@ layout: post
 lang: fr
 title: "Tout me semble vraiment lent"
 date: 2026-12-01
-tldr:
-  - "Bluffé par Muse — il compte tout faire avec, même s'il s'attend à ce que ça s'enshittifie un jour."
-  - "Aucune idée pour le travail ; il ne programme presque plus, donc il ne sait pas ce qu'il peut apporter."
-  - "Il teste des chatbots IA et héberge ses propres instances pour essayer plus de modèles."
+tldr: "Bluffé par Muse, il compte tout faire avec, même s'il s'attend à ce que ça s'enshittifie un jour, alors qu'il n'a aucune idée pour le travail et ne programme presque plus, donc il ne sait pas ce qu'il peut apporter, et il teste des chatbots IA et héberge ses propres instances pour essayer plus de modèles."
 
 ---
 

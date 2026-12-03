@@ -3,9 +3,7 @@ layout: post
 lang: fr
 title: "je ne sais pas comment me sentir"
 date: 2026-03-12
-tldr:
-  - "Plein d'idées et d'ambitions, mais aucune idée de laquelle suivre."
-  - "Il veut faire du journalisme — écrire et enquêter — mais ne sait pas comment."
+tldr: "Il a plein d'idées et d'ambitions, mais aucune idée de laquelle suivre, et il veut faire du journalisme — écrire et enquêter — mais ne sait pas comment."
 
 ---
 

@@ -3,10 +3,7 @@ layout: post
 lang: es
 title: "Sin novedades en el frente laboral"
 date: 2026-11-25
-tldr:
-  - "Sigue buscando trabajo, en realidad buscando ingresos, no un trabajo concreto."
-  - "La prima del seguro de diciembre acaba de quitarle unos cientos de dólares de su cuenta."
-  - "Está de buen humor — come bien, cocina, hace ejercicio, socializa — y está abierto a salir de la ingeniería de software."
+tldr: "Sigue buscando trabajo, en realidad buscando ingresos y no un trabajo concreto, mientras la prima del seguro de diciembre acaba de quitarle unos cientos de dólares de su cuenta, pero está de buen humor, come bien, cocina, hace ejercicio y socializa, y está abierto a salir de la ingeniería de software."
 
 ---
 

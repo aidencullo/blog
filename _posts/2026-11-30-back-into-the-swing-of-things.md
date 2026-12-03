@@ -2,10 +2,7 @@
 layout: post
 title: "Back Into the Swing of Things"
 date: 2026-11-30
-tldr:
-  - "Cold Monday, back into the swing of things after the weekend."
-  - "Did PT, went to the doctor, got some blood work done — call it a win."
-  - "Feeling proactive but directionless, and maybe just procrastinating on the important stuff."
+tldr: "On a cold Monday back into the swing of things after the weekend, he did PT, went to the doctor and got blood work done — call it a win — while feeling proactive but directionless, and maybe just procrastinating on the important stuff."
 
 ---
 
