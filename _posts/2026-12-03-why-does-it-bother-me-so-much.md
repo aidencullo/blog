@@ -18,3 +18,13 @@ Well, like, even my friend Ben did the other day. He was just like, cancel our p
 And what does that — why does that annoy me, though? Like, why does it upset me? I just have this, like, loyalty complex, that I'm like, if you are not a thousand percent loyal to me, that means, like, I actively hate you? Or, like, why is it that you, like, I commit so much to someone, I'm like, oh my god, I would like die for this person, and then I feel like they don't really do the same, and it just causes like a very visceral reaction.
 
 But why? Why does them not being loyal to me cause that reaction? Like, what do I feel? Like, why does that bother me? I still can't really understand it.
+
+---
+
+Okay, this is a continuation. I just get so much out of being — oh man, this fucking woman is pissing me the fuck off.
+
+I feel like maybe part of it comes from the fact that I haven't necessarily conveyed to them how loyal I am to them. I'm just, like, sort of quietly super loyal. But it's like they don't really realize that. Obviously, I mean, in the case of this person I just met — because I just met them, so obviously she wouldn't be able to tell that I'm loyal to them. So maybe it's a reasonable explanation.
+
+I'm still wanting to understand, like, where exactly the anger derives from. Like, what is the emotion? What is the emotion that precedes the anger, and that causes it? Like, I guess it's presumably hurt. And what does it even mean to be hurt? Like, what, yeah, what is being hurt? What does that mean?
+
+Okay, let's cap this. But I feel like it was a good — it was productive, to be honest.
