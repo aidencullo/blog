@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "It Just Feels Really Slow"
-date: 2026-12-01
+date: 2026-12-01 15:59:04 -0500
 tldr: "I'm amazed by Muse and plan to do everything through it, though I expect it to enshittify eventually, while having no idea on the job front and barely programming, so I'm unsure what utility I bring, and I'm testing AI chatbots and hosting my own compute to try more models."
 
 ---

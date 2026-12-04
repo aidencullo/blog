@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Back Into the Swing of Things"
-date: 2026-11-30
+date: 2026-11-30 15:46:39 -0500
 tldr: "On a cold Monday back into the swing of things after the weekend, I did PT, went to the doctor and got blood work done — call it a win — while feeling proactive but directionless, and maybe just procrastinating on the important stuff."
 
 ---

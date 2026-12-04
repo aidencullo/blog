@@ -1,6 +1,6 @@
 ---
 title: "browser shortcuts"
-date: 2026-03-06
+date: 2026-03-06 20:49:37 -0500
 tldr: "Ten Chrome and Firefox keyboard shortcuts I keep coming back to, from Cmd+L for the address bar to Cmd+Shift+T to reopen closed tabs."
 
 ---

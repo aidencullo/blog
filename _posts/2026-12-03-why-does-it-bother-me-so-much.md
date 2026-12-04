@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Why Does It Bother Me So Much?"
-date: 2026-12-03
+date: 2026-12-03 13:09:33 -0500
 tldr: "I have a visceral reaction when people cancel plans or turn down an invitation, and I'm trying to figure out why it feels like abandonment and disloyalty when I commit so fully to people who don't do the same."
 ---
 

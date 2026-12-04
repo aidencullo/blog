@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Prepping for the Party"
-date: 2026-12-04
+date: 2026-12-04 12:01:11 -0500
 tldr: "I didn't sleep well, so the morning started slow and rough, but after meditating and a lot of caffeine I'm feeling okay and getting ready for my housewarming party — and I don't want a slow morning to mire the rest of the day."
 ---
 

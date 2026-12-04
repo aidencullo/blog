@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "ni sé como sentir"
-date: 2026-03-12
+date: 2026-03-12 20:07:55 -0400
 tldr: "I have lots of ideas and ambitions but no idea which one to follow, and I want to do journalism — writing and investigating — but I don't know how."
 
 ---

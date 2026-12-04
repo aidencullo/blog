@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "AI Therapy"
-date: 2026-12-02
+date: 2026-12-02 17:38:50 -0500
 tldr: "AI is so available and instant that it's replacing talking to friends and it calms me down, which makes me wonder about the unforeseen side effects and whether relying on it is a good idea, so I'm trying to go the opposite way and meet people and force real connections, though it's getting hard."
 
 ---

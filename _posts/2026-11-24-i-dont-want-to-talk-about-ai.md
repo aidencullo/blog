@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "I Don't Want to Talk About AI"
-date: 2026-11-24
+date: 2026-11-24 18:54:34 -0500
 tldr: "I feel AI's advance is inevitable, happening right now with the window shrinking fast, and I dread that it will all come crashing down because humans were too vain, arrogant and greedy, leaving writing and philosophizing as the only worthwhile things left — though I hope I'm wrong."
 
 ---

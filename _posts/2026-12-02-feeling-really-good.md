@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Feeling Really Good"
-date: 2026-12-02
+date: 2026-12-02 13:54:21 -0500
 tldr: "I'm feeling great because exercising, socialising, eating well and following my intuition is working, and I applied to a few jobs with a decent idea of what I'm trying to do, though I don't want to go back to being a software engineer and bus tickets home for Christmas are $35, up from $20."
 
 ---

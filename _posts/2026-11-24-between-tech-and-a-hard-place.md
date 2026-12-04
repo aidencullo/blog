@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Between Tech and a Hard Place"
-date: 2026-11-24
+date: 2026-11-24 15:35:07 -0500
 tldr: "I just quit my bar job after six months and I'm now jobless and looking, preferably in tech, after being laid off from JPMorgan in March 2025 and not programming in a long time, and I'm unsure what vocation to pursue while trying to be less fatalistic about it."
 
 ---

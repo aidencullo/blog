@@ -1,6 +1,6 @@
 ---
 title: "puerto querido"
-date: 2026-03-02
+date: 2026-03-02 18:15:31 -0500
 tldr: "I feel at home in Puerto, Mexico and I'm thinking about staying for good, while New York doesn't feel good right now and I wonder what I'd even go back to the US for."
 
 ---

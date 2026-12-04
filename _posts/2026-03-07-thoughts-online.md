@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Thoughts Online"
-date: 2026-03-07
+date: 2026-03-07 15:29:54 -0500
 tldr: "I want to publish all my thoughts online, even ones that belong in a locked diary, and I keep falling for every woman I meet, which I think comes from a lack of self-confidence."
 
 ---
