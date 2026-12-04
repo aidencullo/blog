@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "¿Qué trabajo quiero?"
-date: 2026-12-01
+date: 2026-12-01 13:22:02 -0500
 tldr: "Después de una noche inquieta, una sesión de terapia me hizo darme cuenta de que no sé qué trabajo quiero, aunque me inclino por la tecnología, pero no la ingeniería, quizás QA, pruebas o investigación de sistemas, mientras dudo en hacer entrevistas después de tanto tiempo sin programar."
 
 ---

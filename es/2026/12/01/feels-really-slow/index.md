@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Todo se siente muy lento"
-date: 2026-12-01
+date: 2026-12-01 15:59:04 -0500
 tldr: "Estoy impresionado con Muse y planeo hacer todo con él, aunque espero que con el tiempo se degrade y suba de precio, mientras no tengo idea en lo laboral y apenas programo, así que no sé qué puedo aportar, y estoy probando chatbots de IA y alojando mis propias instancias para probar más modelos."
 
 ---

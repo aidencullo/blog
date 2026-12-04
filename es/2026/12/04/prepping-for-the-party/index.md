@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Preparando la fiesta"
-date: 2026-12-04
+date: 2026-12-04 12:01:11 -0500
 tldr: "No dormí bien, así que la mañana empezó lenta y difícil, pero después de meditar y con mucha cafeína me siento bien y me estoy preparando para mi fiesta de inauguración de la casa — y no quiero que una mañana lenta arruine el resto del día."
 
 ---

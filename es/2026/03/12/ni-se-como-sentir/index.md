@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "ni sé como sentir"
-date: 2026-03-12
+date: 2026-03-12 20:07:55 -0400
 tldr: "Tengo muchas ideas y ambiciones, pero no sé cuál seguir, y quiero hacer periodismo, escribir e investigar, pero no sé cómo."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Paciencia"
-date: 2026-12-03
+date: 2026-12-03 10:21:20 -0500
 tldr: "La paciencia parece casi imposible porque algunas cosas realmente no pueden esperar, y exijo a los demás —y a mí mismo— un estándar casi perfecto de inmediato, pero concentrarme en lo que puedo controlar en el momento me ayuda a practicar la espera."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Lealtad"
-date: 2026-12-03
+date: 2026-12-03 11:00:58 -0500
 tldr: "Una mujer a la que conocía desde hacía dos semanas canceló nuestros planes por algo que no era urgente, y estoy destrozado, preguntándome si estoy siendo impaciente o si a ella simplemente no le interesa tanto, y si debería seguir invirtiendo en esto."
 
 ---

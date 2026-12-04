@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Pensamientos en línea"
-date: 2026-03-07
+date: 2026-03-07 15:29:54 -0500
 tldr: "Quiero publicar todos mis pensamientos en línea, incluso los que deberían quedarse en un diario, y me enamoro de cada mujer que conozco, lo que creo que es falta de confianza en mí mismo."
 
 ---

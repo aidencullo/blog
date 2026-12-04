@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Romance"
-date: 2026-12-04
+date: 2026-12-04 14:40:47 -0500
 tldr: "Estoy luchando con el romance: siento el ick demasiado rápido y soy demasiado exigente con tantas opciones, me apresuro a juzgar si alguien podría ser una relación y luego me lanzo de cabeza, y sé que necesito ir más despacio y ser paciente."
 
 ---

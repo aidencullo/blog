@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "NEET"
-date: 2026-12-03
+date: 2026-12-03 13:15:58 -0500
 tldr: "Digo que no me importa ser NEET, pero sentado en la biblioteca hoy me preocupó estar dejándome llevar poco a poco — sin ducharme, descuidado, sin trabajar — y me pregunté, honestamente, si me he convertido en una de las personas a las que estaba mirando."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Entre la tecnología y la espada y la pared"
-date: 2026-11-24
+date: 2026-11-24 15:35:07 -0500
 tldr: "Acabo de dejar mi trabajo en el bar después de seis meses y busco trabajo, preferiblemente en tecnología, tras ser despedido de JPMorgan en marzo de 2025 y llevar mucho tiempo sin programar, sin saber qué vocación seguir e intentando ser menos fatalista."
 
 ---

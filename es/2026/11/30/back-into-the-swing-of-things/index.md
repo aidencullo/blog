@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Volviendo a la rutina"
-date: 2026-11-30
+date: 2026-11-30 15:46:39 -0500
 tldr: "Un lunes frío, volviendo a la rutina después del fin de semana, hice mi fisioterapia, fui al médico y me hice análisis de sangre, lo que se puede llamar una victoria, mientras me siento proactivo pero sin dirección, y quizás postergando lo importante."
 
 ---

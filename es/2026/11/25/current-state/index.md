@@ -2,7 +2,7 @@
 layout: post
 lang: es
 title: "Sin novedades en el frente laboral"
-date: 2026-11-25
+date: 2026-11-25 13:11:19 -0500
 tldr: "Sigo buscando trabajo, en realidad buscando ingresos y no un trabajo concreto, mientras la prima del seguro de diciembre acaba de quitarme unos cientos de dólares de mi cuenta, pero estoy de buen humor, como bien, cocino, hago ejercicio y socializo, y estoy abierto a salir de la ingeniería de software."
 
 ---
