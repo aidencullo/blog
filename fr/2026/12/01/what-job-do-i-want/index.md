@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Quel métier est-ce que je veux ?"
-date: 2026-12-01
+date: 2026-12-01 13:22:02 -0500
 tldr: "Après une nuit agitée, une séance de thérapie m'a fait réaliser que je ne sais pas quel travail je veux, même si je penche pour la tech, mais pas l'ingénierie, peut-être le QA, les tests ou la recherche sur les systèmes, tout en hésitant à passer des entretiens après si longtemps sans programmer."
 
 ---

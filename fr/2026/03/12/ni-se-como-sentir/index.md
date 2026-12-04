@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "je ne sais pas comment me sentir"
-date: 2026-03-12
+date: 2026-03-12 20:07:55 -0400
 tldr: "J'ai plein d'idées et d'ambitions, mais aucune idée de laquelle suivre, et je veux faire du journalisme — écrire et enquêter — mais je ne sais pas comment."
 
 ---

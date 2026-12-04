@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Romance"
-date: 2026-12-04
+date: 2026-12-04 14:40:47 -0500
 tldr: "Je galère avec la romance — j'ai le ick trop vite et je suis trop exigeant avec tant d'options, je me précipite pour juger si quelqu'un pourrait être une relation puis je plonge tête la première dedans, et je sais que je dois ralentir et être patient."
 
 ---

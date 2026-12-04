@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Pensées en ligne"
-date: 2026-03-07
+date: 2026-03-07 15:29:54 -0500
 tldr: "Je veux publier toutes mes pensées en ligne, même celles qui devraient rester dans un journal intime, et je tombe amoureux de chaque femme que je rencontre, ce que j'attribue à un manque de confiance en moi."
 
 ---

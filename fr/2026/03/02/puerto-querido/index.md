@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "port chéri"
-date: 2026-03-02
+date: 2026-03-02 18:15:31 -0500
 tldr: "Je me sens chez moi à Puerto, au Mexique, et je pense à y rester pour de bon, alors que New York ne me fait pas du bien en ce moment et que je me demande pourquoi je retournerais aux États-Unis."
 
 ---

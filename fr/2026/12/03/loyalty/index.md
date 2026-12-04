@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Loyauté"
-date: 2026-12-03
+date: 2026-12-03 11:00:58 -0500
 tldr: "Une femme que je connaissais depuis deux semaines a annulé nos plans pour quelque chose qui n'était pas urgent, et je suis anéanti, me demandant si je suis impatient ou si elle n'est tout simplement pas si intéressée — et si je dois continuer à m'investir."
 
 ---

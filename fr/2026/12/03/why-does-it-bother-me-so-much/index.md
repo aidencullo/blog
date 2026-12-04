@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Pourquoi ça m'énerve autant ?"
-date: 2026-12-03
+date: 2026-12-03 13:09:33 -0500
 tldr: "J'ai une réaction viscérale quand les gens annulent des plans ou déclinent une invitation, et j'essaie de comprendre pourquoi ça ressemble à de l'abandon et de la déloyauté alors que je m'engage à fond auprès de gens qui ne font pas pareil."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Thread"
-date: 2026-03-18
+date: 2026-03-18 23:04:34 -0400
 tldr: "J'ai créé Thread, un site où tout le monde peut commenter anonymement sans censure, comme une expérience sociale pour voir ce que les gens écrivent et comment ils réagissent, en m'attendant à du spam, des grossièretés et des failles de sécurité qui m'obligeront à le fermer vite."
 
 ---

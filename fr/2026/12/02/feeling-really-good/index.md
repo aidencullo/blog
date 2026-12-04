@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Je me sens vraiment bien"
-date: 2026-12-02
+date: 2026-12-02 13:54:21 -0500
 tldr: "Je me sens vraiment bien parce que faire du sport, socialiser, bien manger et suivre mon intuition fonctionne, et j'ai postulé à quelques emplois avec une assez bonne idée de ce que je cherche, même si je ne veux pas redevenir ingénieur logiciel et que les billets de bus pour rentrer à Noël coûtent 35 $, contre 20 $ avant."
 
 ---

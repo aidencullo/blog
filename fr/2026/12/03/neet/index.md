@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "NEET"
-date: 2026-12-03
+date: 2026-12-03 13:15:58 -0500
 tldr: "Je dis qu'être NEET ne me fait ni chaud ni froid, mais assis à la bibliothèque aujourd'hui, je me suis inquiété de me laisser aller petit à petit — pas douché, négligé, sans travail — et je me suis demandé, honnêtement, si j'étais devenu l'une des personnes que je regardais."
 
 ---

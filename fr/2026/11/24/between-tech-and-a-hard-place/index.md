@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Entre la technologie et une impasse"
-date: 2026-11-24
+date: 2026-11-24 15:35:07 -0500
 tldr: "Je viens de quitter mon travail au bar après six mois et je cherche un emploi, de préférence dans la tech, après avoir été licencié de JPMorgan en mars 2025 et n'avoir pas programmé depuis longtemps, sans savoir quelle vocation choisir tout en essayant d'être moins fataliste."
 
 ---

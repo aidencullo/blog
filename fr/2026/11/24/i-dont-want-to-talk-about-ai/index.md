@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Je ne veux pas parler d'IA"
-date: 2026-11-24
+date: 2026-11-24 18:54:34 -0500
 tldr: "Je sens que l'avancée de l'IA est inévitable, en ce moment même, et que la fenêtre se referme vite, avec un sentiment de malheur que tout va s'effondrer parce que les humains étaient trop vaniteux, arrogants et cupides, et qu'écrire et philosopher semblent être les seules choses qui vaillent la peine, même si j'espère avoir tort."
 
 ---

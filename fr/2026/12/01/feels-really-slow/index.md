@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Tout me semble vraiment lent"
-date: 2026-12-01
+date: 2026-12-01 15:59:04 -0500
 tldr: "Bluffé par Muse, je compte tout faire avec, même si je m'attends à ce que ça s'enshittifie un jour, alors que je n'ai aucune idée pour le travail et ne programme presque plus, donc je ne sais pas ce que je peux apporter, et je teste des chatbots IA et j'héberge mes propres instances pour essayer plus de modèles."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Rien de nouveau sur le front de l'emploi"
-date: 2026-11-25
+date: 2026-11-25 13:11:19 -0500
 tldr: "Je suis toujours en recherche d'emploi, en fait une recherche de revenus et non d'un métier précis, alors que la prime d'assurance de décembre vient de retirer quelques centaines de dollars de mon compte, mais je suis de bonne humeur, je mange bien, je cuisine, je fais du sport, je vois du monde, et je reste ouvert à autre chose que l'ingénierie logicielle."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Faire un premier pas dans les options"
-date: 2026-11-27
+date: 2026-11-27 16:48:37 -0500
 tldr: "J'ai acheté un put sur indice chez Schwab sans m'attendre à ce que ça marche, juste pour tester les options, parce que je ne veux plus d'un emploi où l'on peut me licencier si facilement et je regarde du côté gouvernement, tech ou politique, ou créer ma propre entreprise, alors que mon solde bancaire passé sous le seuil que je m'étais fixé pour les urgences doit me pousser à agir."
 
 ---

@@ -2,7 +2,7 @@
 layout: post
 lang: fr
 title: "Thérapie par IA"
-date: 2026-12-02
+date: 2026-12-02 17:38:50 -0500
 tldr: "L'IA est tellement disponible et instantanée qu'elle remplace les conversations avec mes amis et que ça me calme, ce qui me fait me demander quels sont les effets secondaires imprévus et si m'y appuyer est une bonne idée, alors j'essaie de faire l'inverse et de rencontrer des gens et de forcer de vraies connexions, même si ça devient difficile."
 
 ---
