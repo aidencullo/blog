@@ -2,6 +2,7 @@ title: Aiden's Blog
 description: Personal thoughts on tech, code, and everything in between.
 url: "https://blog.aidencullo.com"
 baseurl: ""
+timezone: America/New_York
 
 permalink: /:year/:month/:day/:title/
 
