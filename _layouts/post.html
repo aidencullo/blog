@@ -26,7 +26,7 @@ layout: default
 {%- endif -%}
 <p><a href="{{ home_url | relative_url }}">{{ home_label }}</a></p>
 <h1>{{ page.title | escape }}</h1>
-<p>{{ page.date | date: "%b %-d, %Y at %-I:%M%P" }} · {{ by_label }} Aiden Cullo</p>
+<p class="meta">{{ page.date | date: "%b %-d, %Y at %-I:%M%P" }} · {{ by_label }} Aiden Cullo</p>
 {%- if page.tldr -%}
 <p><button id="toggle" onclick="toggleMode()">{{ show_full }}</button></p>
 <div id="tldr">
@@ -54,4 +54,4 @@ function toggleMode() {
 {%- else -%}
 {{ content }}
 {%- endif -%}
-<p>{{ bio }}</p>
+<p class="bio">{{ bio }}</p>
