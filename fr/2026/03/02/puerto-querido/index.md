@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "port chéri"
 date: 2026-03-02
-tldr: "Il se sent chez lui à Puerto, au Mexique, et pense à y rester pour de bon, alors que New York ne lui fait pas du bien en ce moment et qu'il se demande pourquoi il retournerait aux États-Unis."
+tldr: "Je me sens chez moi à Puerto, au Mexique, et je pense à y rester pour de bon, alors que New York ne me fait pas du bien en ce moment et que je me demande pourquoi je retournerais aux États-Unis."
 
 ---
 

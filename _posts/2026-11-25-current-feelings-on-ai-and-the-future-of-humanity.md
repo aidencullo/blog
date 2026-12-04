@@ -2,7 +2,7 @@
 layout: post
 title: "Current Feelings on AI and the Future of Humanity"
 date: 2026-11-25
-tldr: "He's still fearful and pessimistic after watching academics, leaders and YouTubers talk AI, since exponential growth is hard to visualise and model behaviour is unpredictable, with real cases of malicious behaviour, though a benevolent superintelligence is possible — it's just really hard to know."
+tldr: "I'm still fearful and pessimistic after watching academics, leaders and YouTubers talk AI, since exponential growth is hard to visualise and model behaviour is unpredictable, with real cases of malicious behaviour, though a benevolent superintelligence is possible — it's just really hard to know."
 
 ---
 

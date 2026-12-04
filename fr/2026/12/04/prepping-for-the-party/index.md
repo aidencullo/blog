@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Préparer la fête"
 date: 2026-12-04
-tldr: "Il n'a pas bien dormi, alors la matinée a commencé lentement et difficilement, mais après avoir médité et beaucoup de caféine, il se sent bien et se prépare pour sa pendaison de crémaillère — et il ne veut pas qu'une matinée lente gâche le reste de sa journée."
+tldr: "Je n'ai pas bien dormi, alors la matinée a commencé lentement et difficilement, mais après avoir médité et beaucoup de caféine, je me sens bien et je me prépare pour ma pendaison de crémaillère — et je ne veux pas qu'une matinée lente gâche le reste de ma journée."
 
 ---
 

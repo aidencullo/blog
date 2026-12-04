@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Todo se siente muy lento"
 date: 2026-12-01
-tldr: "Está impresionado con Muse y planea hacer todo con él, aunque espera que con el tiempo se degrade y suba de precio, mientras no tiene idea en lo laboral y apenas programa, así que no sabe qué puede aportar, y está probando chatbots de IA y alojando sus propias instancias para probar más modelos."
+tldr: "Estoy impresionado con Muse y planeo hacer todo con él, aunque espero que con el tiempo se degrade y suba de precio, mientras no tengo idea en lo laboral y apenas programo, así que no sé qué puedo aportar, y estoy probando chatbots de IA y alojando mis propias instancias para probar más modelos."
 
 ---
 

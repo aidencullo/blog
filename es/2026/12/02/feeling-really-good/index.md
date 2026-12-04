@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Me siento realmente bien"
 date: 2026-12-02
-tldr: "Se siente muy bien porque hacer ejercicio, socializar, comer bien y seguir su intuición está funcionando, y aplicó a algunos trabajos con una idea bastante clara de lo que busca, aunque no quiere volver a ser ingeniero de software y los boletos de autobús a casa por Navidad cuestan $35, antes $20."
+tldr: "Me siento muy bien porque hacer ejercicio, socializar, comer bien y seguir mi intuición está funcionando, y apliqué a algunos trabajos con una idea bastante clara de lo que busco, aunque no quiero volver a ser ingeniero de software y los boletos de autobús a casa por Navidad cuestan $35, antes $20."
 
 ---
 

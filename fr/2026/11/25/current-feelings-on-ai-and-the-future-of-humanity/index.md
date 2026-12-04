@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Ce que je ressens en ce moment sur l'IA et l'avenir de l'humanité"
 date: 2026-11-25
-tldr: "Il est toujours craintif et pessimiste après avoir écouté des universitaires, des leaders et des YouTubeurs parler d'IA, car la croissance exponentielle est difficile à visualiser et le comportement des modèles est imprévisible, avec de vrais cas de comportements malveillants, même si une superintelligence bienveillante est possible, ce qui est vraiment difficile à savoir."
+tldr: "Je suis toujours craintif et pessimiste après avoir écouté des universitaires, des leaders et des YouTubeurs parler d'IA, car la croissance exponentielle est difficile à visualiser et le comportement des modèles est imprévisible, avec de vrais cas de comportements malveillants, même si une superintelligence bienveillante est possible, ce qui est vraiment difficile à savoir."
 
 ---
 

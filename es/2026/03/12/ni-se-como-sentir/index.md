@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "ni sé como sentir"
 date: 2026-03-12
-tldr: "Tiene muchas ideas y ambiciones, pero no sabe cuál seguir, y quiere hacer periodismo, escribir e investigar, pero no sabe cómo."
+tldr: "Tengo muchas ideas y ambiciones, pero no sé cuál seguir, y quiero hacer periodismo, escribir e investigar, pero no sé cómo."
 
 ---
 

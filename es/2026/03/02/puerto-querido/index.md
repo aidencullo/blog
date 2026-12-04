@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "puerto querido"
 date: 2026-03-02
-tldr: "Se siente en casa en Puerto, México, y piensa en quedarse para siempre, mientras Nueva York no le sienta bien ahora mismo y se pregunta para qué volvería a Estados Unidos."
+tldr: "Me siento en casa en Puerto, México, y pienso en quedarme para siempre, mientras Nueva York no me sienta bien ahora mismo y me pregunto para qué volvería a Estados Unidos."
 
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Why Does It Bother Me So Much?"
 date: 2026-12-03
-tldr: "He has a visceral reaction when people cancel plans or turn down an invitation, and he's trying to figure out why it feels like abandonment and disloyalty when he commits so fully to people who don't do the same."
+tldr: "I have a visceral reaction when people cancel plans or turn down an invitation, and I'm trying to figure out why it feels like abandonment and disloyalty when I commit so fully to people who don't do the same."
 ---
 
 Alright, yeah, I wanted to write a post just about, like, I don't know, for me personally, I just have this such a visceral reaction to various things. I mean, yeah, just to various things. One of them being, like, potentially rejection. But just, like, yeah, I mean, honestly, part of this post is like me just trying to figure out what exactly it is that is causing that reaction. Like, what am I feeling?

@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Humanisme"
 date: 2026-12-03
-tldr: "Il s'est surpris à essayer d'optimiser chaque minute en confiant tout à l'IA, a suivi cette logique jusqu'au bout — une IA qui fait tout, ne lui laissant ni but ni contrôle — et il n'arrive pas à concilier ça, même si le but est de mettre fin à la souffrance."
+tldr: "Je me suis surpris à essayer d'optimiser chaque minute en confiant tout à l'IA, j'ai suivi cette logique jusqu'au bout — une IA qui fait tout, ne me laissant ni but ni contrôle — et je n'arrive pas à concilier ça, même si le but est de mettre fin à la souffrance."
 
 ---
 

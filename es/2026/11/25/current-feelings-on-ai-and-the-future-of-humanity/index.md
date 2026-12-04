@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Lo que siento ahora sobre la IA y el futuro de la humanidad"
 date: 2026-11-25
-tldr: "Sigue con miedo y pesimista después de ver a académicos, líderes y youtubers hablar de IA, porque el crecimiento exponencial es difícil de visualizar y el comportamiento de los modelos es impredecible, con casos reales de comportamiento malicioso, aunque una superinteligencia benevolente es posible, pero es muy difícil saberlo."
+tldr: "Sigo con miedo y pesimista después de ver a académicos, líderes y youtubers hablar de IA, porque el crecimiento exponencial es difícil de visualizar y el comportamiento de los modelos es impredecible, con casos reales de comportamiento malicioso, aunque una superinteligencia benevolente es posible, pero es muy difícil saberlo."
 
 ---
 

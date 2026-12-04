@@ -2,7 +2,7 @@
 layout: post
 title: "It Just Feels Really Slow"
 date: 2026-12-01
-tldr: "He's amazed by Muse and plans to do everything through it, though he expects it to enshittify eventually, while having no idea on the job front and barely programming, so he's unsure what utility he brings, and he's testing AI chatbots and hosting his own compute to try more models."
+tldr: "I'm amazed by Muse and plan to do everything through it, though I expect it to enshittify eventually, while having no idea on the job front and barely programming, so I'm unsure what utility I bring, and I'm testing AI chatbots and hosting my own compute to try more models."
 
 ---
 

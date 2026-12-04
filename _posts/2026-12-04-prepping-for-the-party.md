@@ -2,7 +2,7 @@
 layout: post
 title: "Prepping for the Party"
 date: 2026-12-04
-tldr: "He didn't sleep well, so the morning started slow and rough, but after meditating and a lot of caffeine he's feeling okay and getting ready for his housewarming party — and he doesn't want a slow morning to mire the rest of the day."
+tldr: "I didn't sleep well, so the morning started slow and rough, but after meditating and a lot of caffeine I'm feeling okay and getting ready for my housewarming party — and I don't want a slow morning to mire the rest of the day."
 ---
 
 I'm prepping for my party. I'm having a housewarming party, so I'm happy about that — I'm always happy to have people over. It's not going to be a big thing.

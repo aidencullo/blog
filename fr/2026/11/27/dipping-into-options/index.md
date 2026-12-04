@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Faire un premier pas dans les options"
 date: 2026-11-27
-tldr: "Il a acheté un put sur indice chez Schwab sans s'attendre à ce que ça marche, juste pour tester les options, parce qu'il ne veut plus d'un emploi où l'on peut le licencier si facilement et regarde du côté gouvernement, tech ou politique, ou créer sa propre entreprise, alors que son solde bancaire passé sous le seuil qu'il s'était fixé pour les urgences doit le pousser à agir."
+tldr: "J'ai acheté un put sur indice chez Schwab sans m'attendre à ce que ça marche, juste pour tester les options, parce que je ne veux plus d'un emploi où l'on peut me licencier si facilement et je regarde du côté gouvernement, tech ou politique, ou créer ma propre entreprise, alors que mon solde bancaire passé sous le seuil que je m'étais fixé pour les urgences doit me pousser à agir."
 
 ---
 

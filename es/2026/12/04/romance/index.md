@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Romance"
 date: 2026-12-04
-tldr: "Está luchando con el romance: todos sienten el ick demasiado rápido y son demasiado exigentes con tantas opciones, él se apresura a juzgar si alguien podría ser una relación y luego se lanza de cabeza, y sabe que necesita ir más despacio y ser paciente."
+tldr: "Estoy luchando con el romance: siento el ick demasiado rápido y soy demasiado exigente con tantas opciones, me apresuro a juzgar si alguien podría ser una relación y luego me lanzo de cabeza, y sé que necesito ir más despacio y ser paciente."
 
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Dipping Into Options"
 date: 2026-11-27
-tldr: "He bought an index put on Schwab without expecting it to work, just dipping into options, because he doesn't want a job where he can be fired so easily again and is eyeing government, tech or policy, or starting something of his own, while his bank balance dropping below his emergency threshold has to kick him into gear."
+tldr: "I bought an index put on Schwab without expecting it to work, just dipping into options, because I don't want a job where I can be fired so easily again and I'm eyeing government, tech or policy, or starting something of my own, while my bank balance dropping below my emergency threshold has to kick me into gear."
 
 ---
 

@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Pensando en mudarme al extranjero otra vez"
 date: 2026-12-02
-tldr: "Vivió dos años en el extranjero y quiere hacerlo de nuevo, pero ahora es mayor y menos móvil, así que es más difícil, y aunque América Latina era barata y se sentía libre, hacer amigos y salir con alguien era difícil, y trabajar para una empresa mexicana no daría créditos de Seguridad Social de EE. UU."
+tldr: "Viví dos años en el extranjero y quiero hacerlo de nuevo, pero ahora soy mayor y menos móvil, así que es más difícil, y aunque América Latina era barata y me sentía libre, hacer amigos y salir con alguien era difícil, y trabajar para una empresa mexicana no daría créditos de Seguridad Social de EE. UU."
 
 ---
 

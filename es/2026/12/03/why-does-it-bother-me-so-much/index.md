@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "¿Por qué me molesta tanto?"
 date: 2026-12-03
-tldr: "Tiene una reacción visceral cuando la gente cancela planes o rechaza una invitación, y está tratando de averiguar por qué se siente como abandono y deslealtad cuando él se compromete tanto con personas que no hacen lo mismo."
+tldr: "Tengo una reacción visceral cuando la gente cancela planes o rechaza una invitación, y estoy tratando de averiguar por qué se siente como abandono y deslealtad cuando yo me comprometo tanto con personas que no hacen lo mismo."
 
 ---
 

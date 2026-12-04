@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Terapia con IA"
 date: 2026-12-02
-tldr: "La IA es tan disponible e inmediata que está reemplazando hablar con amigos y lo calma, lo que le hace preguntarse por los efectos secundarios imprevistos y si depender de ella es buena idea, así que está intentando ir en la dirección opuesta y conocer gente y forzar conexiones reales, aunque se está poniendo difícil."
+tldr: "La IA es tan disponible e inmediata que está reemplazando hablar con amigos y me calma, lo que me hace preguntarme por los efectos secundarios imprevistos y si depender de ella es buena idea, así que estoy intentando ir en la dirección opuesta y conocer gente y forzar conexiones reales, aunque se está poniendo difícil."
 
 ---
 

@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Probando las opciones"
 date: 2026-11-27
-tldr: "Compró una opción put sobre un índice en Schwab sin esperar que funcione, solo para probar las opciones, porque no quiere un trabajo donde lo puedan despedir tan fácilmente y mira hacia gobierno, tecnología o política, o crear su propia empresa, mientras su saldo bancario bajó del umbral que quería para emergencias y eso tiene que ponerlo en marcha."
+tldr: "Compré una opción put sobre un índice en Schwab sin esperar que funcione, solo para probar las opciones, porque no quiero un trabajo donde me puedan despedir tan fácilmente y miro hacia gobierno, tecnología o política, o crear mi propia empresa, mientras mi saldo bancario bajó del umbral que quería para emergencias y eso tiene que ponerme en marcha."
 
 ---
 

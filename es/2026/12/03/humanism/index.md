@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Humanismo"
 date: 2026-12-03
-tldr: "Se sorprendió tratando de optimizar cada minuto entregándole todo a la IA, siguió eso hasta su final — una IA que hace todo, dejándolo sin propósito y sin control — y no puede reconciliarlo, incluso si el objetivo es acabar con el sufrimiento."
+tldr: "Me sorprendí tratando de optimizar cada minuto entregándole todo a la IA, seguí eso hasta su final — una IA que hace todo, dejándome sin propósito y sin control — y no puedo reconciliarlo, incluso si el objetivo es acabar con el sufrimiento."
 
 ---
 

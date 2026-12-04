@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Thread"
 date: 2026-03-18
-tldr: "Creó Thread, un sitio donde cualquiera puede comentar de forma anónima y sin censura, como un experimento social para ver qué escribe la gente y cómo reacciona, esperando spam, groserías y fallos de seguridad que lo obliguen a cerrarlo pronto."
+tldr: "Creé Thread, un sitio donde cualquiera puede comentar de forma anónima y sin censura, como un experimento social para ver qué escribe la gente y cómo reacciona, esperando spam, groserías y fallos de seguridad que me obliguen a cerrarlo pronto."
 
 ---
 

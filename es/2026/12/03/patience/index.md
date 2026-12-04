@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Paciencia"
 date: 2026-12-03
-tldr: "La paciencia parece casi imposible porque algunas cosas realmente no pueden esperar, y exige a los demás —y a sí mismo— un estándar casi perfecto de inmediato, pero concentrarse en lo que puede controlar en el momento le ayuda a practicar la espera."
+tldr: "La paciencia parece casi imposible porque algunas cosas realmente no pueden esperar, y exijo a los demás —y a mí mismo— un estándar casi perfecto de inmediato, pero concentrarme en lo que puedo controlar en el momento me ayuda a practicar la espera."
 
 ---
 

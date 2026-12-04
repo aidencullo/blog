@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Je pense à repartir vivre à l'étranger"
 date: 2026-12-02
-tldr: "Il a vécu deux ans à l'étranger et veut recommencer, mais il est plus âgé et moins mobile maintenant donc c'est plus difficile, et si l'Amérique latine était bon marché et libératrice, se faire des amis et sortir avec quelqu'un y était difficile, et travailler pour une entreprise mexicaine ne donnerait aucun crédit de Sécurité sociale américaine."
+tldr: "J'ai vécu deux ans à l'étranger et je veux recommencer, mais je suis plus âgé et moins mobile maintenant donc c'est plus difficile, et si l'Amérique latine était bon marché et libératrice, se faire des amis et sortir avec quelqu'un y était difficile, et travailler pour une entreprise mexicaine ne donnerait aucun crédit de Sécurité sociale américaine."
 
 ---
 

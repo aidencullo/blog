@@ -2,7 +2,7 @@
 layout: post
 title: "ni sé como sentir"
 date: 2026-03-12
-tldr: "He has lots of ideas and ambitions but no idea which one to follow, and wants to do journalism — writing and investigating — but doesn't know how."
+tldr: "I have lots of ideas and ambitions but no idea which one to follow, and I want to do journalism — writing and investigating — but I don't know how."
 
 ---
 

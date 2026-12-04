@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Pensées en ligne"
 date: 2026-03-07
-tldr: "Il veut publier toutes ses pensées en ligne, même celles qui devraient rester dans un journal intime, et il tombe amoureux de chaque femme qu'il rencontre, ce qu'il attribue à un manque de confiance en lui."
+tldr: "Je veux publier toutes mes pensées en ligne, même celles qui devraient rester dans un journal intime, et je tombe amoureux de chaque femme que je rencontre, ce que j'attribue à un manque de confiance en moi."
 
 ---
 

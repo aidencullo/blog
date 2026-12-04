@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Loyauté"
 date: 2026-12-03
-tldr: "Une femme qu'il connaissait depuis deux semaines a annulé leurs plans pour quelque chose qui n'était pas urgent, et il est anéanti, se demandant s'il est impatient ou si elle n'est tout simplement pas si intéressée — et s'il doit continuer à s'investir."
+tldr: "Une femme que je connaissais depuis deux semaines a annulé nos plans pour quelque chose qui n'était pas urgent, et je suis anéanti, me demandant si je suis impatient ou si elle n'est tout simplement pas si intéressée — et si je dois continuer à m'investir."
 
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: "Thinking About Moving Abroad Again"
 date: 2026-12-02
-tldr: "He lived abroad for two years and wants to do it again, but he's older and less mobile now so it's harder, and while Latin America was cheap and free, friends and dating were hard, and working for a Mexican company would mean no US Social Security credits."
+tldr: "I lived abroad for two years and want to do it again, but I'm older and less mobile now so it's harder, and while Latin America was cheap and free, friends and dating were hard, and working for a Mexican company would mean no US Social Security credits."
 
 ---
 

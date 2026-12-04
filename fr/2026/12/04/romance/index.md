@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Romance"
 date: 2026-12-04
-tldr: "Il galère avec la romance — tout le monde a le ick trop vite et est trop exigeant avec tant d'options, il se précipite pour juger si quelqu'un pourrait être une relation puis plonge tête la première dedans, et il sait qu'il doit ralentir et être patient."
+tldr: "Je galère avec la romance — j'ai le ick trop vite et je suis trop exigeant avec tant d'options, je me précipite pour juger si quelqu'un pourrait être une relation puis je plonge tête la première dedans, et je sais que je dois ralentir et être patient."
 
 ---
 

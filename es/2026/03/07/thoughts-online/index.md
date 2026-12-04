@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Pensamientos en línea"
 date: 2026-03-07
-tldr: "Quiere publicar todos sus pensamientos en línea, incluso los que deberían quedarse en un diario, y se enamora de cada mujer que conoce, lo que cree que es falta de confianza en sí mismo."
+tldr: "Quiero publicar todos mis pensamientos en línea, incluso los que deberían quedarse en un diario, y me enamoro de cada mujer que conozco, lo que creo que es falta de confianza en mí mismo."
 
 ---
 

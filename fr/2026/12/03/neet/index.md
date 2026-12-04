@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "NEET"
 date: 2026-12-03
-tldr: "Il dit qu'être NEET ne lui fait ni chaud ni froid, mais assis à la bibliothèque aujourd'hui, il s'est inquiété de se laisser aller petit à petit — pas douché, négligé, sans travail — et il s'est demandé, honnêtement, s'il était devenu l'une des personnes qu'il regardait."
+tldr: "Je dis qu'être NEET ne me fait ni chaud ni froid, mais assis à la bibliothèque aujourd'hui, je me suis inquiété de me laisser aller petit à petit — pas douché, négligé, sans travail — et je me suis demandé, honnêtement, si j'étais devenu l'une des personnes que je regardais."
 
 ---
 

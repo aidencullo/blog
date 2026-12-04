@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "NEET"
 date: 2026-12-03
-tldr: "Dice que no le importa ser NEET, pero sentado en la biblioteca hoy le preocupó estar dejándose llevar poco a poco — sin ducharse, descuidado, sin trabajar — y se preguntó, honestamente, si se ha convertido en una de las personas a las que estaba mirando."
+tldr: "Digo que no me importa ser NEET, pero sentado en la biblioteca hoy me preocupó estar dejándome llevar poco a poco — sin ducharme, descuidado, sin trabajar — y me pregunté, honestamente, si me he convertido en una de las personas a las que estaba mirando."
 
 ---
 

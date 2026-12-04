@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Patience"
 date: 2026-12-03
-tldr: "La patience semble presque impossible parce que certaines choses ne peuvent vraiment pas attendre, et il exige des autres — et de lui-même — un standard quasi parfait tout de suite, mais se concentrer sur ce qu'il peut contrôler sur le moment l'aide à s'entraîner à attendre."
+tldr: "La patience semble presque impossible parce que certaines choses ne peuvent vraiment pas attendre, et j'exige des autres — et de moi-même — un standard quasi parfait tout de suite, mais me concentrer sur ce que je peux contrôler sur le moment m'aide à m'entraîner à attendre."
 
 ---
 
