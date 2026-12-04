@@ -9,11 +9,12 @@ layout: default
 {%- else -%}
   {%- assign other_blogs = "My other blogs:" -%}
 {%- endif -%}
+<hr>
 <p>{{ other_blogs }} <a href="https://aidencullo.github.io/ai-stories/">Against AI</a> · <a href="https://aidencullo.github.io/my-blog/">Miscellany</a></p>
 <hr>
 <h1>{{ page.heading | default: site.title | escape }}</h1>
 <hr>
-<p>{{ page.blurb | default: site.description | escape }}</p>
+<p class="meta">{{ page.blurb | default: site.description | escape }}</p>
 <hr>
 {%- if lang == 'en' -%}
   {%- assign posts = site.posts -%}
