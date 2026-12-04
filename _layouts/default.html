@@ -2,16 +2,19 @@
 {%- assign lang = page.lang | default: 'en' -%}
 {%- if lang == 'fr' -%}
   {%- assign site_name = "Le blog d'Aiden" -%}
+  {%- assign lang_label = "Souhaitez-vous le lire dans d'autres langues ?" -%}
   {%- assign en_url = page.url | remove_first: '/fr' -%}
   {%- assign fr_url = page.url -%}
   {%- assign es_url = page.url | replace_first: '/fr', '/es' -%}
 {%- elsif lang == 'es' -%}
   {%- assign site_name = "El blog de Aiden" -%}
+  {%- assign lang_label = "¿Quieres leerlo en otros idiomas?" -%}
   {%- assign en_url = page.url | remove_first: '/es' -%}
   {%- assign fr_url = page.url | replace_first: '/es', '/fr' -%}
   {%- assign es_url = page.url -%}
 {%- else -%}
   {%- assign site_name = site.title -%}
+  {%- assign lang_label = "Would you like it in other languages?" -%}
   {%- assign en_url = page.url -%}
   {%- assign fr_url = '/fr' | append: page.url -%}
   {%- assign es_url = '/es' | append: page.url -%}
@@ -27,7 +30,7 @@
     <title>{{ page.title | escape }}{% if page.title %} · {% endif %}{{ site_name | escape }}</title>
   </head>
   <body>
-    <p><a href="{{ en_url | relative_url }}">English</a> · <a href="{{ fr_url | relative_url }}">Français</a> · <a href="{{ es_url | relative_url }}">Español</a></p>
+    <p>{%- if page.layout == 'home' -%}{{ lang_label }} {% endif -%}<a href="{{ en_url | relative_url }}">English</a> · <a href="{{ fr_url | relative_url }}">Français</a> · <a href="{{ es_url | relative_url }}">Español</a></p>
 {{ content }}
   </body>
 </html>

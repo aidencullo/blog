@@ -7,20 +7,26 @@ layout: default
   {%- assign home_url = "/fr/" -%}
   {%- assign show_full = "Afficher l'article complet" -%}
   {%- assign show_tldr = "Afficher le résumé seulement" -%}
+  {%- assign by_label = "par" -%}
+  {%- assign bio = "Aiden Cullo est ingénieur logiciel à New York et écrit sur la tech, le code et tout le reste." -%}
 {%- elsif lang == 'es' -%}
   {%- assign home_label = "Inicio" -%}
   {%- assign home_url = "/es/" -%}
   {%- assign show_full = "Mostrar el artículo completo" -%}
   {%- assign show_tldr = "Mostrar solo el resumen" -%}
+  {%- assign by_label = "por" -%}
+  {%- assign bio = "Aiden Cullo es ingeniero de software en Nueva York y escribe sobre tecnología, código y todo lo demás." -%}
 {%- else -%}
   {%- assign home_label = "Home" -%}
   {%- assign home_url = "/" -%}
   {%- assign show_full = "Show full post" -%}
   {%- assign show_tldr = "Show TL;DR only" -%}
+  {%- assign by_label = "by" -%}
+  {%- assign bio = "Aiden Cullo is a software engineer in New York City who writes about tech, code, and everything in between." -%}
 {%- endif -%}
 <p><a href="{{ home_url | relative_url }}">{{ home_label }}</a></p>
 <h1>{{ page.title | escape }}</h1>
-<p>{{ page.date | date: "%b %-d, %Y" }}</p>
+<p>{{ page.date | date: "%b %-d, %Y at %-I:%M%P" }} · {{ by_label }} Aiden Cullo</p>
 {%- if page.tldr -%}
 <p><button id="toggle" onclick="toggleMode()">{{ show_full }}</button></p>
 <div id="tldr">
@@ -48,3 +54,4 @@ function toggleMode() {
 {%- else -%}
 {{ content }}
 {%- endif -%}
+<p>{{ bio }}</p>

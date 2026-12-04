@@ -1,13 +1,20 @@
 ---
 layout: default
 ---
-<p><a href="https://aidencullo.github.io/ai-stories/">Against AI</a> · <a href="https://aidencullo.github.io/my-blog/">Miscellany</a></p>
+{%- assign lang = page.lang | default: 'en' -%}
+{%- if lang == 'fr' -%}
+  {%- assign other_blogs = "Mes autres blogs :" -%}
+{%- elsif lang == 'es' -%}
+  {%- assign other_blogs = "Mis otros blogs:" -%}
+{%- else -%}
+  {%- assign other_blogs = "My other blogs:" -%}
+{%- endif -%}
+<p>{{ other_blogs }} <a href="https://aidencullo.github.io/ai-stories/">Against AI</a> · <a href="https://aidencullo.github.io/my-blog/">Miscellany</a></p>
 <hr>
 <h1>{{ page.heading | default: site.title | escape }}</h1>
 <hr>
 <p>{{ page.blurb | default: site.description | escape }}</p>
 <hr>
-{%- assign lang = page.lang | default: 'en' -%}
 {%- if lang == 'en' -%}
   {%- assign posts = site.posts -%}
 {%- else -%}
