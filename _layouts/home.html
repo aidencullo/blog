@@ -1,6 +1,7 @@
 ---
 layout: default
 ---
+<p><a href="https://aidencullo.github.io/ai-stories/">Against AI</a> · <a href="https://aidencullo.github.io/my-blog/">Miscellany</a></p>
 <hr>
 <h1>{{ page.heading | default: site.title | escape }}</h1>
 <hr>
@@ -15,4 +16,3 @@ layout: default
 {%- for post in posts -%}
 <p><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> — {{ post.date | date: "%b %-d, %Y" }}</p>
 {%- endfor -%}
-<p><a href="https://aidencullo.github.io/ai-stories/">Against AI</a> · <a href="https://aidencullo.github.io/my-blog/">Miscellany</a></p>
