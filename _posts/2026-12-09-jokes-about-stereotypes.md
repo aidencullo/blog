@@ -1,0 +1,24 @@
+---
+layout: post
+title: "Jokes About Stereotypes"
+date: 2026-12-09 18:21:17 -0500
+tldr: "I made a joke to a friend that played on a stereotype about women's jobs and she was offended, and now I'm trying to figure out where I actually stand — I agree we shouldn't perpetuate stereotypes, but I only make those jokes with close friends, and maybe it's a growing moment and growth is painful."
+---
+
+I was talking to my friend, and full disclosure — I made a joke. I don't really want to repeat it necessarily, just because I feel like that would — it's not, I mean, it's definitely relevant, of course, but I don't want to focus so much on the exact joke. But I made a joke suggesting that she had some type of job that, you know, is effectively like a prostitute, or something — a job traditionally occupied by women and traditionally looked down upon. And yeah, she got quite offended.
+
+So it just kind of made me think about, you know, there's so many different characteristics of people in particular, like stereotypes, I guess, that we'll make fun of. And the whole kind of joke is like, oh, this is the stereotype — like if you are a black person, maybe you can't swim, or something like that. And particularly making fun of that. I mean, there's like a million different things.
+
+And she was saying, you know, that you shouldn't joke about that stuff, you shouldn't perpetuate those stereotypes. Which, you know, the base idea — I, of course, a thousand percent agree with. We should not be perpetuating these stereotypes, and someone has to really firmly kind of put their foot down, as she has, I guess.
+
+For me, I'm just not sure. I think where I'm at right now is that I would only ever make such a joke — that's either racist, misogynistic, discriminatory, or offensive in some way — I would only make it to close friends. I would never make that joke to a random person, with the idea that, for one, you don't know how they'd react, but two, I just don't want to perpetuate and propagate those stereotypes. So exactly what she's saying. But you know, I guess if you have a lot of close friends, then you will end up doing it anyway.
+
+What I was also thinking of was, you know, me and my friends — people will make a joke about a stereotype that is associated with my race or my upbringing or whatever, and it genuinely wouldn't bother me. And I know that I have certain friends, and I'll make the same joke but towards them, about some friend being Irish or whatever. And it sincerely won't bother them, and it sincerely won't bother me when I'm the one being made fun of. So obviously that is true. I don't feel the weight of the systemic racism or whatever. I'm not really trying to make a statement. I'm honestly just trying to figure out what my own opinion is on it.
+
+I mean, I think she's right. I think that I just don't want to be wrong. I'm trying to find a way to justify it. But I don't know. I mean, it really is just like cancel culture, where I hate to sound like a boomer, but it's like, you can't say anything, you know? And it kind of feels like it sort of takes the color out of life, and we're supposed to ignore all the differences that we have and not pay any mind to them. I think honestly, they're just not ideas that I'm necessarily comfortable with. And the idea of pointing out that someone has a different race and this and that — I feel like that sort of sentiment has been around for so long, to beware of someone's race and not make an off-color comment. Obviously I would never do that. But see, that's the thing, honestly — in private with close friends, I might. Maybe that's wrong.
+
+I mean, yeah, I feel like I have my lines or whatever, of even stuff in private that I wouldn't say because I just don't feel like it's right. So it's just for certain things, my line is saying it in private, not in public. And certain things, frankly — I'm no saint, clearly — so maybe there are things that are slightly off color that I would say in public, but I don't even know or consider them to be off color really at this point. But probably like 10 years in the future, they will be blatantly offensive, you know?
+
+So I think it's also that with cancel culture and the advent of microaggressions, at least I do think people deserve some grace and deserve some patience to adapt to this new world and gain understanding. I mean, honestly, I guess this is basic compassion. And understand the people that are on the receiving end of it and are just suffering, being hurt from it, will have no patience for that, and frankly they shouldn't really.
+
+Yeah, I don't know. Maybe there are jokes I shouldn't even be making amongst my friends. And as I said, there are a lot of jokes that I wouldn't make, just amongst my friends. Yeah, maybe it's a growing moment, and frankly I should be grateful. But growth is painful.
