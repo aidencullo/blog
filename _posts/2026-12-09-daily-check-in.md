@@ -2,15 +2,15 @@
 layout: post
 title: "Daily Check-In"
 date: 2026-12-09 13:13:14 -0500
-tldr: "I'm feeling decent today — I woke up at nine instead of eight, my mornings get eaten up by PT, language practice, and breakfast, and I wasn't able to protect eight hours for deep work, but it hasn't been terrible and I just need to plan better and stop being so ambitious."
+tldr: "I'm feeling decent today — I woke up at nine instead of eight, my mornings get eaten up by PT, language practice, and breakfast, and I couldn't protect eight hours for deep work, but it hasn't been a bad day, and I just need to plan better and stop setting goals I'll never hit."
 ---
 
-I'm feeling very much okay today. The last few hours of the morning, and now into midday, have been good. I've been feeling better and kind of productive.
+I'm feeling decent today. The last few hours of the morning, and now into midday, have been good. I feel better, and even a little productive.
 
-Obviously, I just generally don't have anything kind of anchoring me. I woke up at nine. I try to get up at eight, but I woke up at nine instinctively. I have no idea what happened, I have no recollection of it, but I'm pretty sure that I got up and turned my alarm off, which is annoying.
+The truth is, I don't have much anchoring me. I woke up at nine. I try to get up at eight, but I woke up at nine on instinct. I have no idea what happened, and no memory of it, but I'm fairly certain I got up and switched my alarm off, which is annoying.
 
-Every single day I do these things daily, and it just eats up time. And then by the time I've done my PT and my daily language practice, and made breakfast and ate breakfast, it's like 10, 11. I'm just like, ah, do I go to the library or wherever at this point? I feel like there's just so much unaccounted-for time, where in my schedule I'll kind of be ridiculously ambitious, and I'll invariably not achieve that, obviously, because it was totally unreasonable.
+Every day, the same routine eats up my time. By the time I've done my physical therapy and my daily language practice, made breakfast and eaten it, it's ten or eleven. At that point I wonder whether it's even worth going to the library. There is so much unaccounted-for time, and my schedule is so ridiculously ambitious that I invariably fail to keep it — because it was never reasonable in the first place.
 
-Anyway, just to sum up, I feel decent today. I wasn't able to get out and protect these eight hours to really get some deep work done. But it hasn't been terrible. I mean, that's the thing. I'm not planning — fuck, dude, god damn it, this homeless guy is at this park every single day and he's always talking to me and asking me for shit. Yeah, I really don't want to talk to him today.
+To sum up: I feel decent. I wasn't able to get out and protect eight hours for real deep work. But it hasn't been terrible. The thing is, I'm not planning — fuck, this homeless guy is in the park every single day, always talking to me, always asking me for things. I really don't want to talk to him today.
 
-But yeah, I don't know. I just have to plan better and not be overly ambitious with shit I'm never going to achieve.
+I just have to plan better, and stop being so ambitious about things I'm never going to achieve.
