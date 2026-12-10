@@ -3,7 +3,7 @@ layout: post
 lang: fr
 title: "Blagues sur les stéréotypes"
 date: 2026-12-09 18:21:17 -0500
-tldr: "J'ai fait une blague à une amie qui jouait sur un stéréotype à propos des métiers des femmes et elle a été offensée, et maintenant j'essaie de comprendre où je me situe vraiment — je suis d'accord qu'on ne devrait pas perpétuer les stéréotypes, mais je ne fais ce genre de blagues qu'avec des amis proches, et c'est peut-être un moment de croissance, et grandir, ça fait mal."
+tldr: "J'essaie de comprendre où je me situe sur les blagues sur les stéréotypes — je suis d'accord qu'elles perpétuent des préjudices et je ne les raconterais qu'en privé avec des amis proches, mais je rechigne aussi face à l'impression qu'on ne peut plus rien dire, et c'est peut-être juste moi qui résiste à un moment de croissance douloureux."
 
 ---
 

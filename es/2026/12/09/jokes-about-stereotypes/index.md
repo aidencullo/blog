@@ -3,7 +3,7 @@ layout: post
 lang: es
 title: "Chistes sobre los estereotipos"
 date: 2026-12-09 18:21:17 -0500
-tldr: "Le hice un chiste a una amiga que jugaba con un estereotipo sobre los trabajos de las mujeres y se ofendió, y ahora estoy tratando de entender dónde me paro realmente — estoy de acuerdo en que no deberíamos perpetuar los estereotipos, pero solo hago ese tipo de chistes con amigos cercanos, y quizá sea un momento de crecimiento, y crecer duele."
+tldr: "Estoy tratando de entender dónde me paro con los chistes sobre estereotipos — estoy de acuerdo en que perpetúan el daño y solo los contaría en privado con amigos cercanos, pero también me molesta la sensación de que ya no se puede decir nada, y quizá sea solo yo resistiéndome a una parte dolorosa del crecimiento."
 
 ---
 

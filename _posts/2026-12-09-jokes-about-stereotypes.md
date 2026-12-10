@@ -2,7 +2,7 @@
 layout: post
 title: "Jokes About Stereotypes"
 date: 2026-12-09 18:21:17 -0500
-tldr: "I made a joke to a friend that played on a stereotype about women's jobs and she was offended, and now I'm trying to figure out where I actually stand — I agree we shouldn't perpetuate stereotypes, but I only make those jokes with close friends, and maybe it's a growing moment and growth is painful."
+tldr: "I'm trying to figure out where I stand on stereotype jokes — I agree they perpetuate harm and would only ever tell them privately with close friends, but I also bristle at the feeling that you can't say anything anymore, and maybe that's just me resisting a painful bit of growth."
 ---
 
 I was talking to my friend, and full disclosure — I made a joke. I don't really want to repeat it necessarily, just because I feel like that would — it's not, I mean, it's definitely relevant, of course, but I don't want to focus so much on the exact joke. But I made a joke suggesting that she had some type of job that, you know, is effectively like a prostitute, or something — a job traditionally occupied by women and traditionally looked down upon. And yeah, she got quite offended.
