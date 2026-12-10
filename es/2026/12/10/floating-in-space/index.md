@@ -1,0 +1,10 @@
+---
+layout: post
+lang: es
+title: "Flotando en el espacio"
+date: 2026-12-10 16:51:07 -0500
+tldr: "Estoy flotando en el espacio en este momento — no sé qué dirección darle a mi vida, si el periodismo u otra cosa, y dudo que sondear los sistemas de IA por mi cuenta me lleve a algún lado, pero sé que quiero trabajar con otras personas en preguntas que realmente importan."
+
+---
+
+Sí, esto es solo otra cosa personal. Hombre, me cabreé como un caballo de carreras. Sí, no sé. O sea, siempre estoy pensando en qué estoy haciendo con mi vida, en qué dirección estoy tratando de llevar las cosas. Siento que a veces estoy tratando de hacer cosas geniales e innovadoras, pero tampoco quiero estar trabajando solo. Pero supongo que tal vez tengo que estarlo, potencialmente, para estar dispuesto a hacer algo impactante. Simplemente no sé. Realmente no sé. Siento que estoy flotando en el espacio, y me he sentido así por un tiempo. Pero estoy probando cosas, tratando de subir videos, y no sé. Sí, no estoy seguro de estar llegando a algún lado, y me pregunto — ¿voy a poder descubrir algo con matices, de cualquier manera, forma o modo, que un informático profesional...? No sé. Dudo un poco de mí mismo y de mi capacidad, lo cual es un poco malo. Pero sí, lo que estoy haciendo ahora mismo, sondear estos sistemas de IA — no me importaría hacerlo con un grupo o algo así. Pero sí, simplemente no sé cuál es mi trabajo ideal. Realmente no lo sé. Estoy tratando de ser periodista. Estoy tratando de... No tengo ni puta idea, honestamente. También apliqué a un montón de trabajos, pero es que — no he hecho full stack desde hace siglos, desde hace eones, así que no quiero... No voy a mentir, realmente no quiero... No quiero estar atrapado frente a una computadora. No quiero estar simplemente programando, construyendo, a estas alturas. No sé. Quiero trabajar con otras personas, y en temas y preguntas más cruciales. Hombre, me siento muy perdido, y definitivamente me siento bastante pesimista en este momento.

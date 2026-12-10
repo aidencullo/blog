@@ -1,0 +1,10 @@
+---
+layout: post
+lang: fr
+title: "Flotter dans l'espace"
+date: 2026-12-10 16:51:07 -0500
+tldr: "Je flotte dans l'espace en ce moment — je ne sais pas quelle direction donner à ma vie, que ce soit le journalisme ou autre chose, et je doute que sonder les systèmes d'IA tout seul mène quelque part, mais je sais que je veux travailler avec d'autres personnes sur des questions qui comptent vraiment."
+
+---
+
+Ouais, c'est juste un autre truc personnel. Mec, je me suis énervé comme un cheval de course. Ouais, je sais pas. Enfin, je pense tout le temps à ce que je fais de ma vie, à la direction que j'essaie de lui donner. J'ai l'impression que parfois j'essaie de faire des trucs cools, innovants, mais je veux pas non plus juste travailler tout seul. Mais je suppose que je dois peut-être l'être, potentiellement, pour être prêt à faire quelque chose d'impactant. Je sais juste pas. Je sais vraiment pas. J'ai l'impression de juste flotter dans l'espace, et ça fait un moment que je ressens ça. Mais j'essaie juste des trucs, j'essaie de mettre des vidéos en ligne, et je sais pas. Ouais, je suis pas sûr d'aller quelque part, et je me demande un peu — est-ce que je vais pouvoir découvrir quelque chose de nuancé, d'une manière ou d'une autre, qu'un informaticien professionnel... Je sais pas. Je doute un peu de moi et de mes capacités, ce qui est un peu mauvais. Mais ouais, juste ce que je fais en ce moment, sonder ces systèmes d'IA — ça ne me dérangerait pas de le faire avec un groupe ou quelque chose comme ça. Mais ouais, je sais juste pas quel est mon job idéal. Vraiment pas. J'essaie d'être journaliste. J'essaie de... Je n'en ai aucune putain d'idée, honnêtement. J'ai aussi postulé à plein de jobs, mais c'est juste que — ça fait des lustres, des éons, que je n'ai pas fait de full stack, alors je veux pas... Je vais pas mentir, je veux pas vraiment... Je veux pas être coincé devant un ordinateur. Je veux pas juste programmer, construire, à ce stade. Je sais pas. Je veux travailler avec d'autres personnes, et sur des questions et des problèmes plus cruciaux. Mec, je me sens vraiment perdu, et je me sens définitivement assez pessimiste en ce moment.
