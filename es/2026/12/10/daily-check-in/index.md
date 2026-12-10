@@ -3,14 +3,13 @@ layout: post
 lang: es
 title: "Chequeo diario"
 date: 2026-12-10 11:01:08 -0500
-tldr: "Me siento bien hoy — me levanté a las ocho como un reloj, aunque apenas recuerdo que sonara la alarma."
+tldr: "Me siento bien hoy — me levanté a las ocho como un reloj, aunque apenas recuerdo que sonara la alarma, pero aun así no salí como lo había planeado, y sigo poniéndome metas imposibles y luego sintiéndome mal cuando no las cumplo."
+---
+
+Me siento bien. Hoy otra vez, me levanté a las — es extraño, porque me levanto como un reloj. Estoy bastante seguro de que sonó mi alarma — la puse para las ocho — pero tengo un recuerdo muy borroso de eso. De alguna manera, así es como funciona el cerebro.
 
 ---
 
-Me siento bien. O sea, hoy otra vez, me levanté a las — es una locura, porque me levanto como un reloj. Estoy bastante seguro de que mi alarma — levantarme a las 8 a. m., o sea, puse la alarma, así que tengo un recuerdo muy borroso de eso, solo porque, como, de alguna manera — mira, sea como sea que funcione tu cerebro.
+No pude levantarme y salir como lo había imaginado o planeado. En general, sin embargo, me siento bien — bastante bien, en realidad. Dormí bien. Obviamente me habría gustado levantarme y salir a las nueve, pero eso no pasó. Son las once ahora. Hice algunas cosas; fui algo productivo. Pero si me levanto a las nueve, he perdido esa hora en la que normalmente me preparo y me muevo, yendo a la biblioteca a la que voy. He perdido eso, más o menos.
 
----
-
-Sí, no pude levantarme y salir como lo había imaginado o planeado. Y esa es la cosa — tengo todas estas — sí, en general me siento bien, bastante bien, dormí bien. Sí, o sea, obviamente me habría gustado levantarme y salir a las 9 a. m., pero eso no pasó. O sea, wow, son las 11. Hice algunas cosas, creo — fui algo productivo. Sí, o sea, yo no soy — como, si me levanto a las nueve, entonces he perdido esa hora en la que normalmente me preparo y quizás me muevo, yendo a la biblioteca a la que voy. Así que he perdido eso, más o menos.
-
-O sea, practiqué un montón de francés hoy, y árabe, incluso empecé a practicar algo de alemán, así que fue definitivamente muy productivo. O sea, en un mundo ideal, ya hice todo, preparé mi desayuno, incluso preparé el almuerzo, y estoy en la biblioteca a las 9 a. m., ¿sabes? Supongo que voy a intentar eso mañana. Sí, no pasó hoy. O sea, no es demasiado tarde para llegar ahí a las 12 o lo que sea. Creo que simplemente — como dije ayer — son estos objetivos irrazonables, ridículos, imposibles que me pongo, y luego cuando no los alcanzo, me pongo triste.
+Practiqué un montón de francés hoy, y árabe, e incluso empecé a practicar algo de alemán, así que fue definitivamente muy productivo. En un mundo ideal, ya habría hecho todo, preparado mi desayuno, incluso preparado el almuerzo, y estaría en la biblioteca a las nueve. Supongo que voy a apuntar a eso mañana. No pasó hoy — aunque no es demasiado tarde para llegar ahí al mediodía. Creo que simplemente — como dije ayer — me pongo estos objetivos irrazonables, ridículos, imposibles, y luego cuando no los alcanzo, me pongo triste.

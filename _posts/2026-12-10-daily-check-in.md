@@ -2,13 +2,13 @@
 layout: post
 title: "Daily Check-In"
 date: 2026-12-10 11:01:08 -0500
-tldr: "I'm feeling okay today — I got up at eight like clockwork, though I have such a fuzzy recollection of the alarm going off."
+tldr: "I'm feeling okay today — I got up at eight like clockwork, even though I barely remember the alarm going off, but I still didn't get out the door the way I planned, and I keep setting myself impossible goals and then feeling bad when I miss them."
 ---
 
-I'm feeling okay. Like, today again, I got up at — it's crazy, because I get up like clockwork. I'm pretty sure my alarm — getting up at 8 am, I mean, I set the alarm, so I have such a fuzzy recollection of it, just because, like, somehow — look, however your brain works.
+I'm feeling okay. Today, again, I got up at — it's strange, because I get up like clockwork. I'm fairly sure my alarm went off — I set it for eight — but I have such a fuzzy recollection of it. Somehow, that's just how the brain works.
 
 ---
 
-Yeah, I wasn't able to get up and out like I envisioned or planned. And that's the thing — I have all these — yeah, on the whole I'm feeling okay, pretty good, slept fine. Yeah, I mean, obviously I would have wanted to get up and out at 9 am, but that didn't happen. I mean, it's wow, it's 11. I got some shit done, I feel like — was somewhat productive. Yeah, I mean, I'm just not — like, if I get up at nine, then I've lost that hour where I'm usually preparing and maybe moving around, moving to whatever library I go to. So I've kind of lost that.
+I wasn't able to get up and out the way I envisioned or planned. On the whole, though, I'm feeling okay — pretty good, actually. I slept fine. Obviously I would have liked to get up and out by nine, but that didn't happen. It's eleven now. I got some shit done; I was somewhat productive. But if I get up at nine, I've lost the hour when I'm usually getting ready and moving around, heading to whatever library I go to. I've kind of lost that.
 
-I mean, I practiced a ton of French today, and Arabic, even started practicing some German, so it was definitely very productive. I mean, in an ideal world, I've gotten everything done, made my breakfast, even made lunch, and I'm at the library at 9 am, you know? I guess I'm going to strive for that tomorrow. Yeah, it didn't happen today. I mean, it's not too late to get there by 12 or whatever. I think I just — as I said yesterday — just like these unreasonable, ridiculous, impossible goals I set for myself, and then when I don't achieve them, I get sad.
+I practiced a ton of French today, and Arabic, and I even started practicing some German, so it was definitely very productive. In an ideal world, I'd have gotten everything done, made breakfast, even made lunch, and been at the library by nine. I suppose I'll aim for that tomorrow. It didn't happen today — though it's not too late to get there by noon. I think I just — as I said yesterday — set myself these unreasonable, ridiculous, impossible goals, and then when I don't achieve them, I get sad.
