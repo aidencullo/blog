@@ -10,4 +10,4 @@ Yesterday someone mentioned that they still see their high school friends, and I
 
 With my college friends, I did want to stay friends. I reached out, and after a while they stopped responding. That felt different. I don't know why they stopped, but it didn't feel like I'd just walked away from those friendships.
 
-Another thing that's happened a bunch of times is that I'll make a friend and one of us is interested in more. If the other person doesn't feel the same way, it can feel like the friendship is just fucking over. I've felt dropped like a bad habit. But when I'm the one who's interested and it's not mutual, I try to drop the friendship completely too. I don't know what to make of that, except that I do it too.
+Another thing that's happened a bunch of times is that I'll make a friend and one of us is interested in more. If the other person doesn't feel the same way, it can feel like the friendship is just fucking over. I've felt dropped like a bad habit. But when I'm the one who's interested and it's not mutual, I try not to drop the friendship.
