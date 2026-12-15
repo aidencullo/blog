@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "I Just Cook What I Can"
+title: "Cooking Catharsis"
 date: 2026-12-15 12:25:06 -0500
 ---
 
