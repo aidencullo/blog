@@ -22,5 +22,5 @@ layout: default
   {%- assign posts = site.pages | where: "lang", lang | where: "layout", "post" | sort: "date" | reverse -%}
 {%- endif -%}
 {%- for post in posts -%}
-<p{% if lang == 'en' %} style="margin-block: 0.4em;"{% endif %}><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> — {{ post.date | date: "%b %-d, %Y" }}</p>
+<p style="margin-block: 0.4em;"><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a> — {{ post.date | date: "%b %-d, %Y" }}</p>
 {%- endfor -%}
